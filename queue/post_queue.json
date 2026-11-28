@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items.",
- "updated": "2026-11-28T08:05-05:00",
+ "updated": "2026-11-28T12:30-05:00",
  "items": {
   "2026-11-30_broad": {
    "scheduled_for_et": "2026-11-30T11:30",
@@ -39,6 +39,76 @@
     "youtube": null
    },
    "posted_note": "Nov 28 maker: media_url now points at the same video hosted on GitHub (raw.githubusercontent.com), so the laptop can download it directly; no need to move files from Downloads."
+  },
+  "2026-12-02_broad": {
+   "key": "2026-12-02_broad",
+   "scheduled_for_et": "2026-12-02T11:30",
+   "format": "reel",
+   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nHow trousers should fit: the 3-check mirror test. The waist holds a tucked shirt on its own (pinch more than an inch and it's too big). Sit, then stand: nothing pulls at the seat or thigh, and the leg falls straight. Then the check nobody tells you: turn around, and if the back of the hem creases on your shoe, they're too long.\n\nSave this for your next fitting, and follow for more.\n\n#mensoutfit #howtrousersshouldfit #pleatedtrousers #mensfashiontips #angeldepartment",
+   "youtube_title": "How Trousers Should Fit: The 3-Check Mirror Test #mensfashion",
+   "youtube_tags": [
+    "how trousers should fit",
+    "how pants should fit men",
+    "trouser fit guide",
+    "mens fashion tips",
+    "angel department"
+   ],
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_trousers_A_reach.mp4",
+   "tiktok_title": "How trousers should fit: the 3-check mirror test",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2026-12-02_niche": {
+   "key": "2026-12-02_niche",
+   "scheduled_for_et": "2026-12-02T17:30",
+   "format": "reel",
+   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nWhat is a trouser break? The hem test. Stand still in the shoes you'll actually wear. Front: no break (the hem just reaches the shoe), a half break (a slight dent, back still smooth) or a full break (fabric pools at the ankle). Back: if it creases, they're too long. A wider leg sits a little longer than a slim one, so one length doesn't suit every pair.\n\nEvery Angel Department piece will have a size chart, so you know your fit before you buy. Save this before your next tailor visit, and follow.\n\n#menswear #trouserbreak #howlongshouldtrousersbe #widelegtrousers #angeldepartment",
+   "youtube_title": "What Is a Trouser Break? The Hem Test Men Skip #menswear",
+   "youtube_tags": [
+    "what is a trouser break",
+    "trouser break",
+    "how long should trousers be men",
+    "pant break guide",
+    "angel department"
+   ],
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_trousers_B_qualify.mp4",
+   "tiktok_title": "What is a trouser break? The hem test",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2026-12-02_conversion": {
+   "key": "2026-12-02_conversion",
+   "scheduled_for_et": "2026-12-02T19:30",
+   "format": "breakdown",
+   "carousel_urls": [
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_01.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_02.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_03.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_04.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_05.png"
+   ],
+   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nMen's outfit breakdown: every piece in this fit. Look 01, ivory and chocolate brown.\nKnitted Polo 111, ivory: fitted through the chest and arms, worn open at the collar.\nTrouser 001, chocolate brown: 100% cotton gabardine, 300 GSM, pre-shrunk, double pleats, folded star tab.\nLeather loafers, dark brown: a fuller trouser needs a shoe with some weight.\n\nFirst drop February 4, 4:44 PM ET. Every drop is limited, delivered within 60 days, with a size chart on every piece. Join the waitlist for first access: link on my page.\n\n#mensoutfit #pleatedtrousers #nologos #mensloafers #angeldepartment",
+   "youtube_title": "Men's Outfit Breakdown: Ivory Polo + Pleated Trousers #mensoutfit",
+   "youtube_tags": [
+    "mens outfit breakdown",
+    "pleated trousers outfit",
+    "ivory polo outfit men",
+    "no logo clothing",
+    "angel department"
+   ],
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_breakdown_look01.mp4",
+   "tiktok_title": "Men's outfit breakdown: every piece in this fit",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
   }
  }
 }
