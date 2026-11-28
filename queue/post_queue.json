@@ -2,44 +2,6 @@
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items.",
  "updated": "2026-11-28T12:30-05:00",
  "items": {
-  "2026-11-30_broad": {
-   "scheduled_for_et": "2026-11-30T11:30",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-11-29_occasion_part2.mp4",
-   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nDress codes for men explained (part 2 of 3): casual, smart casual, business casual and cocktail, and when you're not sure, go one step above the room. Then the swap system: one base of wide trousers and a fitted knit, and swap one or two pieces for work, a date or a night out.\n\nPart 3: the exact outfits.\n\n#dresscode #smartcasual #businesscasual #mensstyle #angeldepartment",
-   "youtube_title": "Dress Codes for Men Explained + The Swap System (Part 2) #mensstyle",
-   "youtube_tags": [
-    "dress codes explained men",
-    "smart casual men",
-    "business casual men",
-    "capsule wardrobe men",
-    "angel department"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   },
-   "posted_note": "Nov 28 maker: media_url now points at the same video hosted on GitHub (raw.githubusercontent.com), so the laptop can download it directly; no need to move files from Downloads."
-  },
-  "2026-11-30_niche": {
-   "scheduled_for_et": "2026-11-30T15:30",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-11-29_occasion_part3_drop.mp4",
-   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nMen's outfits for work, a date and a night out (part 3 of 3): the Knitted Polo for work, the Henley Classic for the date, the Evening Henley or Signature Layer for the night. Same trousers morning to night, just swap the top. Ready-made looks with a size chart for every piece. First drop February 4, and every drop is limited.\n\nWe're setting up shop now. Join the waitlist for first access: link on my page.\n\n#mensoutfits #outfitideas #dateoutfit #mensstyle #angeldepartment",
-   "youtube_title": "Men's Outfits for Work, a Date and a Night Out (Part 3) #mensoutfits",
-   "youtube_tags": [
-    "mens outfits for work",
-    "date outfit men",
-    "night out outfit men",
-    "mens outfit ideas",
-    "angel department"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   },
-   "posted_note": "Nov 28 maker: media_url now points at the same video hosted on GitHub (raw.githubusercontent.com), so the laptop can download it directly; no need to move files from Downloads."
-  },
   "2026-12-02_broad": {
    "key": "2026-12-02_broad",
    "scheduled_for_et": "2026-12-02T11:30",
