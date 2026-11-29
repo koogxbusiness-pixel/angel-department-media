@@ -3,7 +3,7 @@
 Runs on the owner's laptop. It only posts; the cloud maker makes everything.
 
 1. Read `queue/post_queue.json` in this repo (koogxbusiness-pixel/angel-department-media) with the GitHub connector.
-2. For each item whose `scheduled_for_et` is still in the future and has a platform with `posted_to` = null:
+2. For each item whose `scheduled_for_et` is still in the future, has a platform with `posted_to` = null, and is NOT marked `hold: true` (held items are never scheduled):
    - Download `media_url` into the connected folder "Angel Department daily content run" as `<key>.mp4` (if over the Chrome upload limit, make an under-10 MB copy in `upload_10mb/`, full length, no trimming).
    - Schedule it in each app's NATIVE scheduler at `scheduled_for_et` (Eastern time; check the scheduler's time zone):
      - TikTok: tiktok.com/tiktokstudio/upload -> caption -> AI-generated content ON -> Schedule.

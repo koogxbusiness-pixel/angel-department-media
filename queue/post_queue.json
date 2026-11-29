@@ -1,5 +1,5 @@
 {
- "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items.",
+ "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled.",
  "updated": "2026-11-28T12:30-05:00",
  "items": {
   "2026-12-02_broad": {
@@ -21,7 +21,9 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner liked it; waits for his go-ahead."
   },
   "2026-12-02_niche": {
    "key": "2026-12-02_niche",
@@ -42,7 +44,9 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner liked it; waits for his go-ahead."
   },
   "2026-12-02_conversion": {
    "key": "2026-12-02_conversion",
@@ -70,7 +74,9 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner rejected this one; withdrawn."
   }
  }
 }
