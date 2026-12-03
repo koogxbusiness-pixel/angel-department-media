@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled.",
- "updated": "2026-11-28T12:30-05:00",
+ "updated": "2026-12-03T07:50-05:00",
  "items": {
   "2026-12-02_broad": {
    "key": "2026-12-02_broad",
@@ -23,7 +23,7 @@
     "youtube": null
    },
    "hold": true,
-   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner liked it; waits for his go-ahead."
+   "posted_note": "ON HOLD (Dec 3 maker check): fails the owner's Dec 2 revised format (over 50 s, 'congratulations' line; broad also opens 'as hell'). Owner said remake if it fails, so do not schedule."
   },
   "2026-12-02_niche": {
    "key": "2026-12-02_niche",
@@ -46,7 +46,7 @@
     "youtube": null
    },
    "hold": true,
-   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner liked it; waits for his go-ahead."
+   "posted_note": "ON HOLD (Dec 3 maker check): fails the owner's Dec 2 revised format (over 50 s, 'congratulations' line; broad also opens 'as hell'). Owner said remake if it fails, so do not schedule."
   },
   "2026-12-02_conversion": {
    "key": "2026-12-02_conversion",
