@@ -1,82 +1,262 @@
 {
- "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled.",
- "updated": "2026-12-03T07:50-05:00",
+ "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9: instagram_mode 'trial' = post as an Instagram Trial reel (non-followers first); if Meta Business Suite has no Trial option, leave Instagram null and note 'owner posts as trial from phone'. original_alt items are Instagram-only hook tests.",
+ "updated": "2026-12-09T17:10-05:00",
  "items": {
-  "2026-12-02_broad": {
-   "key": "2026-12-02_broad",
-   "scheduled_for_et": "2026-12-02T11:30",
+  "2026-12-10_remix1": {
+   "key": "2026-12-10_remix1",
+   "scheduled_for_et": "2026-12-10T11:30",
    "format": "reel",
-   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nHow trousers should fit: the 3-check mirror test. The waist holds a tucked shirt on its own (pinch more than an inch and it's too big). Sit, then stand: nothing pulls at the seat or thigh, and the leg falls straight. Then the check nobody tells you: turn around, and if the back of the hem creases on your shoe, they're too long.\n\nSave this for your next fitting, and follow for more.\n\n#mensoutfit #howtrousersshouldfit #pleatedtrousers #mensfashiontips #angeldepartment",
-   "youtube_title": "How Trousers Should Fit: The 3-Check Mirror Test #mensfashion",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_colours1.mp4",
+   "caption": "Outfit colour combinations: why your outfit looks random. Three colours fighting, and the mistake that sits right by your face.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#mensfashion #outfitcolors #colorcombination #menswear #angeldepartment",
+   "youtube_title": "Why Your Outfit Looks Random: Colours Fighting #mensfashion",
    "youtube_tags": [
-    "how trousers should fit",
-    "how pants should fit men",
-    "trouser fit guide",
+    "outfit colour combinations men",
+    "why my outfit looks off",
+    "mens colour matching",
     "mens fashion tips",
     "angel department"
    ],
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_trousers_A_reach.mp4",
-   "tiktok_title": "How trousers should fit: the 3-check mirror test",
+   "tiktok_title": "Why your outfit looks random",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
-   "posted_note": "ON HOLD (Dec 3 maker check): fails the owner's Dec 2 revised format (over 50 s, 'congratulations' line; broad also opens 'as hell'). Owner said remake if it fails, so do not schedule."
+   "revamp_of": "2026-11-24_colours_p1",
+   "rung": 1
   },
-  "2026-12-02_niche": {
-   "key": "2026-12-02_niche",
-   "scheduled_for_et": "2026-12-02T17:30",
+  "2026-12-10_remix2": {
+   "key": "2026-12-10_remix2",
+   "scheduled_for_et": "2026-12-10T17:30",
    "format": "reel",
-   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nWhat is a trouser break? The hem test. Stand still in the shoes you'll actually wear. Front: no break (the hem just reaches the shoe), a half break (a slight dent, back still smooth) or a full break (fabric pools at the ankle). Back: if it creases, they're too long. A wider leg sits a little longer than a slim one, so one length doesn't suit every pair.\n\nEvery Angel Department piece will have a size chart, so you know your fit before you buy. Save this before your next tailor visit, and follow.\n\n#menswear #trouserbreak #howlongshouldtrousersbe #widelegtrousers #angeldepartment",
-   "youtube_title": "What Is a Trouser Break? The Hem Test Men Skip #menswear",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_cologne1.mp4",
+   "caption": "Why does my cologne fade so fast? Most sprays are mostly alcohol, and your nose stops noticing. The fix: a stronger formula, worn lighter.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#cologne #fragrancetips #mensgrooming #menswear #angeldepartment",
+   "youtube_title": "Why Your Cologne Fades Before Lunch #cologne",
    "youtube_tags": [
-    "what is a trouser break",
-    "trouser break",
-    "how long should trousers be men",
-    "pant break guide",
+    "why does cologne fade",
+    "how to make cologne last",
+    "eau de toilette vs eau de parfum",
+    "mens fragrance tips",
     "angel department"
    ],
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_trousers_B_qualify.mp4",
-   "tiktok_title": "What is a trouser break? The hem test",
+   "tiktok_title": "Why your cologne fades before lunch",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
-   "posted_note": "ON HOLD (Dec 3 maker check): fails the owner's Dec 2 revised format (over 50 s, 'congratulations' line; broad also opens 'as hell'). Owner said remake if it fails, so do not schedule."
+   "revamp_of": "2026-11-26_fragrance_p1",
+   "rung": 1
   },
-  "2026-12-02_conversion": {
-   "key": "2026-12-02_conversion",
-   "scheduled_for_et": "2026-12-02T19:30",
-   "format": "breakdown",
-   "carousel_urls": [
-    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_01.png",
-    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_02.png",
-    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_03.png",
-    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_04.png",
-    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/2026-12-02_look01/slide_05.png"
-   ],
-   "caption": "Angel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nMen's outfit breakdown: every piece in this fit. Look 01, ivory and chocolate brown.\nKnitted Polo 111, ivory: fitted through the chest and arms, worn open at the collar.\nTrouser 001, chocolate brown: 100% cotton gabardine, 300 GSM, pre-shrunk, double pleats, folded star tab.\nLeather loafers, dark brown: a fuller trouser needs a shoe with some weight.\n\nFirst drop February 4, 4:44 PM ET. Every drop is limited, delivered within 60 days, with a size chart on every piece. Join the waitlist for first access: link on my page.\n\n#mensoutfit #pleatedtrousers #nologos #mensloafers #angeldepartment",
-   "youtube_title": "Men's Outfit Breakdown: Ivory Polo + Pleated Trousers #mensoutfit",
+  "2026-12-10_original": {
+   "key": "2026-12-10_original",
+   "scheduled_for_et": "2026-12-10T19:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_original_colour_rule.mp4",
+   "caption": "Outfit colour combinations men: the three-colour rule. Base, partner, accent, and your shoes count. This winter's base: chocolate brown.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
+   "youtube_title": "Outfit Colour Combinations Men: The 3-Colour Rule #mensfashion",
    "youtube_tags": [
-    "mens outfit breakdown",
-    "pleated trousers outfit",
-    "ivory polo outfit men",
-    "no logo clothing",
+    "outfit colour combinations men",
+    "three colour rule men",
+    "what colours go with brown trousers",
+    "mens winter outfits",
     "angel department"
    ],
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-02_breakdown_look01.mp4",
-   "tiktok_title": "Men's outfit breakdown: every piece in this fit",
+   "tiktok_title": "Outfit colour combinations: the 3-colour rule",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2026-12-10_original_alt": {
+   "key": "2026-12-10_original_alt",
+   "scheduled_for_et": "2026-12-10T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_original_colour_rule_althook.mp4",
+   "caption": "Outfit colour combinations men: count the colours you're wearing. More than three? Here's the rule.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "trial",
+   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": null,
+    "youtube": "skipped"
+   }
+  },
+  "2026-12-11_remix1": {
+   "key": "2026-12-11_remix1",
+   "scheduled_for_et": "2026-12-11T11:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_colours2.mp4",
+   "caption": "What colours suit me? The 30-second wrist and paper test, then the 60/30/10 rule to turn them into an outfit.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#whatcolourssuitme #undertone #mensfashion #menswear #angeldepartment",
+   "youtube_title": "What Colours Suit Me? The 30-Second Test #mensfashion",
+   "youtube_tags": [
+    "what colours suit me men",
+    "undertone test",
+    "60 30 10 rule outfit",
+    "mens colour guide",
+    "angel department"
+   ],
+   "tiktok_title": "What colours suit me? The 30-second test",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
-   "posted_note": "ON HOLD (owner, Nov 28): do not schedule. Owner rejected this one; withdrawn."
+   "revamp_of": "2026-11-25_colours_p2",
+   "rung": 1
+  },
+  "2026-12-11_remix2": {
+   "key": "2026-12-11_remix2",
+   "scheduled_for_et": "2026-12-11T17:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_fit1.mp4",
+   "caption": "How clothes should fit men: people guess what you earn from your fit. The study, the spots that give you away, and the one nobody checks.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howclothesshouldfit #mensfit #mensfashion #menswear #angeldepartment",
+   "youtube_title": "How Clothes Should Fit Men: The Spots That Give You Away #mensfashion",
+   "youtube_tags": [
+    "how clothes should fit men",
+    "tailored vs off the rack",
+    "trousers too long",
+    "mens fit guide",
+    "angel department"
+   ],
+   "tiktok_title": "How clothes should fit: the spots that give you away",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "revamp_of": "2026-11-23_fit_p1",
+   "rung": 1
+  },
+  "2026-12-11_original": {
+   "key": "2026-12-11_original",
+   "scheduled_for_et": "2026-12-11T19:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_original_cologne_room.mp4",
+   "caption": "How to wear cologne: pick the strength by the room, not the bottle. Day, office, date night: three levels.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "How to Wear Cologne: Pick the Strength by the Room #cologne",
+   "youtube_tags": [
+    "how to wear cologne",
+    "how many sprays of cologne",
+    "cologne for the office",
+    "eau de parfum for date night",
+    "angel department"
+   ],
+   "tiktok_title": "How to wear cologne: strength by the room",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2026-12-11_original_alt": {
+   "key": "2026-12-11_original_alt",
+   "scheduled_for_et": "2026-12-11T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_original_cologne_room_althook.mp4",
+   "caption": "How to wear cologne: too loud at the office, too quiet on a date? Wrong strength for the room.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "trial",
+   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": null,
+    "youtube": "skipped"
+   }
+  },
+  "2026-12-12_remix1": {
+   "key": "2026-12-12_remix1",
+   "scheduled_for_et": "2026-12-12T11:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_remix_cologne2.mp4",
+   "caption": "Cologne dupes vs perfume oil: your $200 bottle has a $50 twin, and a third option that lasts longer than both.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#colognedupes #perfumeoil #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "Cologne Dupes vs Perfume Oil: The 3 Levels #cologne",
+   "youtube_tags": [
+    "cologne dupes",
+    "perfume oil vs cologne",
+    "how to make fragrance last",
+    "mens fragrance tips",
+    "angel department"
+   ],
+   "tiktok_title": "Cologne dupes vs perfume oil",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "revamp_of": "2026-11-27_fragrance_p2",
+   "rung": 1
+  },
+  "2026-12-12_original": {
+   "key": "2026-12-12_original",
+   "scheduled_for_et": "2026-12-12T19:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_original_holiday_party.mp4",
+   "caption": "What to wear to a holiday party, men: read the invite, then pick your level. Friends, the office, cocktail. Same trousers.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
+   "youtube_title": "What to Wear to a Holiday Party, Men: 3 Levels #mensfashion",
+   "youtube_tags": [
+    "what to wear to a holiday party men",
+    "office christmas party outfit men",
+    "cocktail attire men",
+    "mens holiday outfits",
+    "angel department"
+   ],
+   "tiktok_title": "What to wear to a holiday party: 3 levels",
+   "instagram_mode": "trial",
+   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2026-12-12_original_alt": {
+   "key": "2026-12-12_original_alt",
+   "scheduled_for_et": "2026-12-12T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_original_holiday_party_althook.mp4",
+   "caption": "What to wear to a holiday party, men: one pair of trousers covers friends, the office and cocktail. Here's what changes.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "trial",
+   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": null,
+    "youtube": "skipped"
+   }
   }
  }
 }
