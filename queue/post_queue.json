@@ -1,5 +1,5 @@
 {
- "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9: instagram_mode 'trial' = post as an Instagram Trial reel (non-followers first); if Meta Business Suite has no Trial option, leave Instagram null and note 'owner posts as trial from phone'. original_alt items are Instagram-only hook tests.",
+ "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
  "updated": "2026-12-09T17:10-05:00",
  "items": {
   "2026-12-10_remix1": {
@@ -18,8 +18,7 @@
     "angel department"
    ],
    "tiktok_title": "Why your outfit looks random",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -44,8 +43,7 @@
     "angel department"
    ],
    "tiktok_title": "Why your cologne fades before lunch",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -70,8 +68,7 @@
     "angel department"
    ],
    "tiktok_title": "Outfit colour combinations: the 3-colour rule",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -88,13 +85,14 @@
    "youtube_title": "",
    "youtube_tags": "",
    "tiktok_title": "",
-   "instagram_mode": "trial",
-   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": "skipped",
+    "tiktok": null,
     "instagram": null,
-    "youtube": "skipped"
-   }
+    "youtube": null
+   },
+   "hold": true,
+   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
   },
   "2026-12-11_remix1": {
    "key": "2026-12-11_remix1",
@@ -112,8 +110,7 @@
     "angel department"
    ],
    "tiktok_title": "What colours suit me? The 30-second test",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -138,8 +135,7 @@
     "angel department"
    ],
    "tiktok_title": "How clothes should fit: the spots that give you away",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -164,8 +160,7 @@
     "angel department"
    ],
    "tiktok_title": "How to wear cologne: strength by the room",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -182,13 +177,14 @@
    "youtube_title": "",
    "youtube_tags": "",
    "tiktok_title": "",
-   "instagram_mode": "trial",
-   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": "skipped",
+    "tiktok": null,
     "instagram": null,
-    "youtube": "skipped"
-   }
+    "youtube": null
+   },
+   "hold": true,
+   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
   },
   "2026-12-12_remix1": {
    "key": "2026-12-12_remix1",
@@ -206,8 +202,7 @@
     "angel department"
    ],
    "tiktok_title": "Cologne dupes vs perfume oil",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -232,8 +227,7 @@
     "angel department"
    ],
    "tiktok_title": "What to wear to a holiday party: 3 levels",
-   "instagram_mode": "trial",
-   "instagram_note": "Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
@@ -250,13 +244,14 @@
    "youtube_title": "",
    "youtube_tags": "",
    "tiktok_title": "",
-   "instagram_mode": "trial",
-   "instagram_note": "Instagram TRIAL only: alternate hook of the same day's original, to compare the two hooks. Post as an Instagram TRIAL reel (non-followers first). If Meta Business Suite has no Trial option, do not post it: owner posts as trial from phone.",
+   "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": "skipped",
+    "tiktok": null,
     "instagram": null,
-    "youtube": "skipped"
-   }
+    "youtube": null
+   },
+   "hold": true,
+   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
   }
  }
 }
