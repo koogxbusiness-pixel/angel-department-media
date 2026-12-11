@@ -25,7 +25,9 @@
     "youtube": null
    },
    "revamp_of": "2026-11-24_colours_p1",
-   "rung": 1
+   "rung": 1,
+   "hold": true,
+   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
   },
   "2026-12-10_remix2": {
    "key": "2026-12-10_remix2",
@@ -50,14 +52,16 @@
     "youtube": null
    },
    "revamp_of": "2026-11-26_fragrance_p1",
-   "rung": 1
+   "rung": 1,
+   "hold": true,
+   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
   },
   "2026-12-10_original": {
    "key": "2026-12-10_original",
-   "scheduled_for_et": "2026-12-10T19:30",
+   "scheduled_for_et": "2026-12-12T19:30",
    "format": "reel",
    "kind": "original",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_original_colour_rule.mp4",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_colour_rule.mp4",
    "caption": "Outfit colour combinations men: the three-colour rule. Base, partner, accent, and your shoes count. This winter's base: chocolate brown.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
    "youtube_title": "Outfit Colour Combinations Men: The 3-Colour Rule #mensfashion",
    "youtube_tags": [
@@ -73,7 +77,10 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "file": null,
+   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
   },
   "2026-12-10_original_alt": {
    "key": "2026-12-10_original_alt",
@@ -92,7 +99,7 @@
     "youtube": null
    },
    "hold": true,
-   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
+   "posted_note": "HOLD: old-format alt hook, superseded by v2."
   },
   "2026-12-11_remix1": {
    "key": "2026-12-11_remix1",
@@ -117,7 +124,9 @@
     "youtube": null
    },
    "revamp_of": "2026-11-25_colours_p2",
-   "rung": 1
+   "rung": 1,
+   "hold": true,
+   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
   },
   "2026-12-11_remix2": {
    "key": "2026-12-11_remix2",
@@ -142,14 +151,16 @@
     "youtube": null
    },
    "revamp_of": "2026-11-23_fit_p1",
-   "rung": 1
+   "rung": 1,
+   "hold": true,
+   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
   },
   "2026-12-11_original": {
    "key": "2026-12-11_original",
-   "scheduled_for_et": "2026-12-11T19:30",
+   "scheduled_for_et": "2026-12-13T19:30",
    "format": "reel",
    "kind": "original",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_original_cologne_room.mp4",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_cologne_room.mp4",
    "caption": "How to wear cologne: pick the strength by the room, not the bottle. Day, office, date night: three levels.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
    "youtube_title": "How to Wear Cologne: Pick the Strength by the Room #cologne",
    "youtube_tags": [
@@ -165,7 +176,10 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "file": null,
+   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
   },
   "2026-12-11_original_alt": {
    "key": "2026-12-11_original_alt",
@@ -184,7 +198,7 @@
     "youtube": null
    },
    "hold": true,
-   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
+   "posted_note": "HOLD: old-format alt hook, superseded by v2."
   },
   "2026-12-12_remix1": {
    "key": "2026-12-12_remix1",
@@ -209,14 +223,16 @@
     "youtube": null
    },
    "revamp_of": "2026-11-27_fragrance_p2",
-   "rung": 1
+   "rung": 1,
+   "hold": true,
+   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
   },
   "2026-12-12_original": {
    "key": "2026-12-12_original",
-   "scheduled_for_et": "2026-12-12T19:30",
+   "scheduled_for_et": "2026-12-14T19:30",
    "format": "reel",
    "kind": "original",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_original_holiday_party.mp4",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_holiday_party.mp4",
    "caption": "What to wear to a holiday party, men: read the invite, then pick your level. Friends, the office, cocktail. Same trousers.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
    "youtube_title": "What to Wear to a Holiday Party, Men: 3 Levels #mensfashion",
    "youtube_tags": [
@@ -232,7 +248,10 @@
     "tiktok": null,
     "instagram": null,
     "youtube": null
-   }
+   },
+   "hold": true,
+   "file": null,
+   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
   },
   "2026-12-12_original_alt": {
    "key": "2026-12-12_original_alt",
@@ -251,7 +270,7 @@
     "youtube": null
    },
    "hold": true,
-   "posted_note": "BANKED alternate-hook version (owner Dec 9: one alt hook per original). Owner correction 3:58 PM: no IG Trial reels, everything posts normally, so this is held instead of posting the same day. Use it as a later rung or if the original loses its first 3 s."
+   "posted_note": "HOLD: old-format alt hook, superseded by v2."
   }
  }
 }
