@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-12T01:50-05:00",
+ "updated": "2026-12-12T03:40-05:00",
  "items": {
   "2026-12-10_remix1": {
    "key": "2026-12-10_remix1",
@@ -74,13 +74,13 @@
    "tiktok_title": "Outfit colour combinations: the 3-colour rule",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 17:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 13 19:30 ET.",
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 17:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 13 19:30 ET. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page).",
    "structure": "A (control)"
   },
   "2026-12-10_original_alt": {
@@ -174,13 +174,13 @@
    "tiktok_title": "How to wear cologne: strength by the room",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 11:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 12 11:30 ET.",
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 11:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 12 11:30 ET. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page).",
    "structure": "A (control)"
   },
   "2026-12-11_original_alt": {
@@ -247,13 +247,13 @@
    "tiktok_title": "What to wear to a holiday party: 3 levels",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 19:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 14 17:30 ET.",
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 19:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only. RESCHEDULED Dec 11 ~10:30 PM ET for the structure test (structure A, control): post Dec 14 17:30 ET. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page).",
    "structure": "A (control)"
   },
   "2026-12-12_original_alt": {
@@ -294,13 +294,13 @@
    "tiktok_title": "Holiday party outfits: 3 invites, 1 pair of trousers",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-12_colour_C": {
    "key": "2026-12-12_colour_C",
@@ -321,13 +321,13 @@
    "tiktok_title": "Wedding guest outfit: why it looks random",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-13_cologne_B": {
    "key": "2026-12-13_cologne_B",
@@ -348,13 +348,13 @@
    "tiktok_title": "How much cologne on a first date",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-13_holiday_C": {
    "key": "2026-12-13_holiday_C",
@@ -375,13 +375,13 @@
    "tiktok_title": "Holiday dinner outfit: same budget, different label",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-14_cologne_C": {
    "key": "2026-12-14_cologne_C",
@@ -402,13 +402,13 @@
    "tiktok_title": "Too much cologne? Why you can't smell it",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure C (story). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-14_colour_B": {
    "key": "2026-12-14_colour_B",
@@ -429,13 +429,13 @@
    "tiktok_title": "Date night outfit: the 3-colour rule",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "scheduled",
+    "instagram": "scheduled",
+    "youtube": "scheduled"
    },
    "hold": false,
    "file": null,
-   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube."
+   "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube. SCHEDULED Dec 12 ~3:55 AM ET on TikTok, Instagram, YouTube (laptop poster; recorded from Morning Page)."
   },
   "2026-12-12_carousel_01": {
    "key": "2026-12-12_carousel_01",
@@ -456,12 +456,12 @@
    ],
    "caption": "Four looks. Three colours, max.\n\nEach piece has an ID, not a name. Trouser 001, Polo 111, Jacket 222, Henley 002, Tee 001.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: angeldepartment.com, link on my page.\n\n#menswear #outfitideas #mensoutfits #angeldepartment #wideleg",
    "posted_to": {
-    "instagram": null,
-    "tiktok": null,
+    "instagram": "posted",
+    "tiktok": "posted",
     "youtube": "skipped"
    },
    "hold": false,
-   "posted_note": "OWNER Dec 12 ~1:45 AM ET: post NOW. Instagram this one time only; all future carousels go to TikTok only. ON HOLD (owner Dec 12 ~2 AM): Jacket 222 is waist-length; looks 01 and 03 are being redrawn. HOLD Dec 12 ~2 AM: jacket length being corrected (waist-length); do not post until hold is removed. FIXED ~2:10 AM: slides 1 and 3 redrawn with the waist-length jacket; hold removed, post as soon as a run starts."
+   "posted_note": "OWNER Dec 12 ~1:45 AM ET: post NOW. Instagram this one time only; all future carousels go to TikTok only. ON HOLD (owner Dec 12 ~2 AM): Jacket 222 is waist-length; looks 01 and 03 are being redrawn. HOLD Dec 12 ~2 AM: jacket length being corrected (waist-length); do not post until hold is removed. FIXED ~2:10 AM: slides 1 and 3 redrawn with the waist-length jacket; hold removed, post as soon as a run starts. POSTED Dec 12 ~2:20-3:55 AM ET by the laptop poster (TikTok photo mode, 5 slides, AI label on; Instagram 5 slides). Recorded from the Morning Page POSTER line."
   }
  }
 }
