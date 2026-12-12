@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-09T17:10-05:00",
+ "updated": "2026-12-11T19:30-05:00",
  "items": {
   "2026-12-10_remix1": {
    "key": "2026-12-10_remix1",
@@ -20,14 +20,14 @@
    "tiktok_title": "Why your outfit looks random",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "revamp_of": "2026-11-24_colours_p1",
    "rung": 1,
    "hold": true,
-   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
   "2026-12-10_remix2": {
    "key": "2026-12-10_remix2",
@@ -47,18 +47,18 @@
    "tiktok_title": "Why your cologne fades before lunch",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "revamp_of": "2026-11-26_fragrance_p1",
    "rung": 1,
    "hold": true,
-   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
-  "2026-12-10_original": {
-   "key": "2026-12-10_original",
-   "scheduled_for_et": "2026-12-12T19:30",
+  "2026-12-11_tonight": {
+   "key": "2026-12-11_tonight",
+   "scheduled_for_et": "2026-12-11T21:30",
    "format": "reel",
    "kind": "original",
    "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_colour_rule.mp4",
@@ -78,9 +78,9 @@
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
+   "hold": false,
    "file": null,
-   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
+   "posted_note": "v2: about a minute, owner Dec 11 structure, full-screen founder card at the brand line. Owner approved posting (Dec 11)."
   },
   "2026-12-10_original_alt": {
    "key": "2026-12-10_original_alt",
@@ -94,12 +94,12 @@
    "tiktok_title": "",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "hold": true,
-   "posted_note": "HOLD: old-format alt hook, superseded by v2."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
   "2026-12-11_remix1": {
    "key": "2026-12-11_remix1",
@@ -119,14 +119,14 @@
    "tiktok_title": "What colours suit me? The 30-second test",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "revamp_of": "2026-11-25_colours_p2",
    "rung": 1,
    "hold": true,
-   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
   "2026-12-11_remix2": {
    "key": "2026-12-11_remix2",
@@ -146,18 +146,18 @@
    "tiktok_title": "How clothes should fit: the spots that give you away",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "revamp_of": "2026-11-23_fit_p1",
    "rung": 1,
    "hold": true,
-   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
-  "2026-12-11_original": {
-   "key": "2026-12-11_original",
-   "scheduled_for_et": "2026-12-13T19:30",
+  "2026-12-12_broad": {
+   "key": "2026-12-12_broad",
+   "scheduled_for_et": "2026-12-12T11:30",
    "format": "reel",
    "kind": "original",
    "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_cologne_room.mp4",
@@ -177,9 +177,9 @@
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
+   "hold": false,
    "file": null,
-   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
+   "posted_note": "v2: about a minute, owner Dec 11 structure, full-screen founder card at the brand line. Owner approved posting (Dec 11)."
   },
   "2026-12-11_original_alt": {
    "key": "2026-12-11_original_alt",
@@ -193,12 +193,12 @@
    "tiktok_title": "",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "hold": true,
-   "posted_note": "HOLD: old-format alt hook, superseded by v2."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
   "2026-12-12_remix1": {
    "key": "2026-12-12_remix1",
@@ -218,18 +218,18 @@
    "tiktok_title": "Cologne dupes vs perfume oil",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "revamp_of": "2026-11-27_fragrance_p2",
    "rung": 1,
    "hold": true,
-   "posted_note": "HOLD: short (32-38 s) remix; owner Dec 11 wants about a minute. To be rebuilt to the v2 structure."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   },
-  "2026-12-12_original": {
-   "key": "2026-12-12_original",
-   "scheduled_for_et": "2026-12-14T19:30",
+  "2026-12-12_conversion": {
+   "key": "2026-12-12_conversion",
+   "scheduled_for_et": "2026-12-12T19:30",
    "format": "reel",
    "kind": "original",
    "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_holiday_party.mp4",
@@ -249,9 +249,9 @@
     "instagram": null,
     "youtube": null
    },
-   "hold": true,
+   "hold": false,
    "file": null,
-   "posted_note": "v2 (owner Dec 11 structure, about a minute, garment pop-ups). HOLD: waiting for the owner to approve the v2 videos."
+   "posted_note": "v2: about a minute, owner Dec 11 structure, full-screen founder card at the brand line. Owner approved posting (Dec 11)."
   },
   "2026-12-12_original_alt": {
    "key": "2026-12-12_original_alt",
@@ -265,12 +265,12 @@
    "tiktok_title": "",
    "instagram_mode": "normal",
    "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
    },
    "hold": true,
-   "posted_note": "HOLD: old-format alt hook, superseded by v2."
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   }
  }
 }
