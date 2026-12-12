@@ -1,276 +1,276 @@
 {
-  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
-  "updated": "2026-12-11T21:15-05:00",
-  "items": {
-    "2026-12-10_remix1": {
-      "key": "2026-12-10_remix1",
-      "scheduled_for_et": "2026-12-10T11:30",
-      "format": "reel",
-      "kind": "remix",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_colours1.mp4",
-      "caption": "Outfit colour combinations: why your outfit looks random. Three colours fighting, and the mistake that sits right by your face.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#mensfashion #outfitcolors #colorcombination #menswear #angeldepartment",
-      "youtube_title": "Why Your Outfit Looks Random: Colours Fighting #mensfashion",
-      "youtube_tags": [
-        "outfit colour combinations men",
-        "why my outfit looks off",
-        "mens colour matching",
-        "mens fashion tips",
-        "angel department"
-      ],
-      "tiktok_title": "Why your outfit looks random",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "revamp_of": "2026-11-24_colours_p1",
-      "rung": 1,
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-10_remix2": {
-      "key": "2026-12-10_remix2",
-      "scheduled_for_et": "2026-12-10T17:30",
-      "format": "reel",
-      "kind": "remix",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_cologne1.mp4",
-      "caption": "Why does my cologne fade so fast? Most sprays are mostly alcohol, and your nose stops noticing. The fix: a stronger formula, worn lighter.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#cologne #fragrancetips #mensgrooming #menswear #angeldepartment",
-      "youtube_title": "Why Your Cologne Fades Before Lunch #cologne",
-      "youtube_tags": [
-        "why does cologne fade",
-        "how to make cologne last",
-        "eau de toilette vs eau de parfum",
-        "mens fragrance tips",
-        "angel department"
-      ],
-      "tiktok_title": "Why your cologne fades before lunch",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "revamp_of": "2026-11-26_fragrance_p1",
-      "rung": 1,
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-11_tonight": {
-      "key": "2026-12-11_tonight",
-      "scheduled_for_et": "2026-12-12T17:30",
-      "format": "reel",
-      "kind": "original",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_colour_rule.mp4",
-      "caption": "Outfit colour combinations men: the three-colour rule. Base, partner, accent, and your shoes count. This winter's base: chocolate brown.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
-      "youtube_title": "Outfit Colour Combinations Men: The 3-Colour Rule #mensfashion",
-      "youtube_tags": [
-        "outfit colour combinations men",
-        "three colour rule men",
-        "what colours go with brown trousers",
-        "mens winter outfits",
-        "angel department"
-      ],
-      "tiktok_title": "Outfit colour combinations: the 3-colour rule",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      },
-      "hold": false,
-      "file": null,
-      "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 17:30 ET as a normal reel on TikTok, Instagram and YouTube."
-    },
-    "2026-12-10_original_alt": {
-      "key": "2026-12-10_original_alt",
-      "scheduled_for_et": "2026-12-10T20:30",
-      "format": "reel",
-      "kind": "original_alt",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_original_colour_rule_althook.mp4",
-      "caption": "Outfit colour combinations men: count the colours you're wearing. More than three? Here's the rule.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
-      "youtube_title": "",
-      "youtube_tags": "",
-      "tiktok_title": "",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-11_remix1": {
-      "key": "2026-12-11_remix1",
-      "scheduled_for_et": "2026-12-11T11:30",
-      "format": "reel",
-      "kind": "remix",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_colours2.mp4",
-      "caption": "What colours suit me? The 30-second wrist and paper test, then the 60/30/10 rule to turn them into an outfit.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#whatcolourssuitme #undertone #mensfashion #menswear #angeldepartment",
-      "youtube_title": "What Colours Suit Me? The 30-Second Test #mensfashion",
-      "youtube_tags": [
-        "what colours suit me men",
-        "undertone test",
-        "60 30 10 rule outfit",
-        "mens colour guide",
-        "angel department"
-      ],
-      "tiktok_title": "What colours suit me? The 30-second test",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "revamp_of": "2026-11-25_colours_p2",
-      "rung": 1,
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-11_remix2": {
-      "key": "2026-12-11_remix2",
-      "scheduled_for_et": "2026-12-11T17:30",
-      "format": "reel",
-      "kind": "remix",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_fit1.mp4",
-      "caption": "How clothes should fit men: people guess what you earn from your fit. The study, the spots that give you away, and the one nobody checks.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howclothesshouldfit #mensfit #mensfashion #menswear #angeldepartment",
-      "youtube_title": "How Clothes Should Fit Men: The Spots That Give You Away #mensfashion",
-      "youtube_tags": [
-        "how clothes should fit men",
-        "tailored vs off the rack",
-        "trousers too long",
-        "mens fit guide",
-        "angel department"
-      ],
-      "tiktok_title": "How clothes should fit: the spots that give you away",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "revamp_of": "2026-11-23_fit_p1",
-      "rung": 1,
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-12_broad": {
-      "key": "2026-12-12_broad",
-      "scheduled_for_et": "2026-12-12T11:30",
-      "format": "reel",
-      "kind": "original",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_cologne_room.mp4",
-      "caption": "How to wear cologne: pick the strength by the room, not the bottle. Day, office, date night: three levels.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
-      "youtube_title": "How to Wear Cologne: Pick the Strength by the Room #cologne",
-      "youtube_tags": [
-        "how to wear cologne",
-        "how many sprays of cologne",
-        "cologne for the office",
-        "eau de parfum for date night",
-        "angel department"
-      ],
-      "tiktok_title": "How to wear cologne: strength by the room",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      },
-      "hold": false,
-      "file": null,
-      "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 11:30 ET as a normal reel on TikTok, Instagram and YouTube."
-    },
-    "2026-12-11_original_alt": {
-      "key": "2026-12-11_original_alt",
-      "scheduled_for_et": "2026-12-11T20:30",
-      "format": "reel",
-      "kind": "original_alt",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_original_cologne_room_althook.mp4",
-      "caption": "How to wear cologne: too loud at the office, too quiet on a date? Wrong strength for the room.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
-      "youtube_title": "",
-      "youtube_tags": "",
-      "tiktok_title": "",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-12_remix1": {
-      "key": "2026-12-12_remix1",
-      "scheduled_for_et": "2026-12-12T11:30",
-      "format": "reel",
-      "kind": "remix",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_remix_cologne2.mp4",
-      "caption": "Cologne dupes vs perfume oil: your $200 bottle has a $50 twin, and a third option that lasts longer than both.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#colognedupes #perfumeoil #fragrancetips #menswear #angeldepartment",
-      "youtube_title": "Cologne Dupes vs Perfume Oil: The 3 Levels #cologne",
-      "youtube_tags": [
-        "cologne dupes",
-        "perfume oil vs cologne",
-        "how to make fragrance last",
-        "mens fragrance tips",
-        "angel department"
-      ],
-      "tiktok_title": "Cologne dupes vs perfume oil",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "revamp_of": "2026-11-27_fragrance_p2",
-      "rung": 1,
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    },
-    "2026-12-12_conversion": {
-      "key": "2026-12-12_conversion",
-      "scheduled_for_et": "2026-12-12T19:30",
-      "format": "reel",
-      "kind": "original",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_holiday_party.mp4",
-      "caption": "What to wear to a holiday party, men: read the invite, then pick your level. Friends, the office, cocktail. Same trousers.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
-      "youtube_title": "What to Wear to a Holiday Party, Men: 3 Levels #mensfashion",
-      "youtube_tags": [
-        "what to wear to a holiday party men",
-        "office christmas party outfit men",
-        "cocktail attire men",
-        "mens holiday outfits",
-        "angel department"
-      ],
-      "tiktok_title": "What to wear to a holiday party: 3 levels",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      },
-      "hold": false,
-      "file": null,
-      "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 19:30 ET as a normal reel on TikTok, Instagram and YouTube."
-    },
-    "2026-12-12_original_alt": {
-      "key": "2026-12-12_original_alt",
-      "scheduled_for_et": "2026-12-12T20:30",
-      "format": "reel",
-      "kind": "original_alt",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_original_holiday_party_althook.mp4",
-      "caption": "What to wear to a holiday party, men: one pair of trousers covers friends, the office and cocktail. Here's what changes.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
-      "youtube_title": "",
-      "youtube_tags": "",
-      "tiktok_title": "",
-      "instagram_mode": "normal",
-      "posted_to": {
-        "tiktok": "skipped",
-        "instagram": "skipped",
-        "youtube": "skipped"
-      },
-      "hold": true,
-      "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
-    }
+ "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
+ "updated": "2026-12-11T21:35-05:00",
+ "items": {
+  "2026-12-10_remix1": {
+   "key": "2026-12-10_remix1",
+   "scheduled_for_et": "2026-12-10T11:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_colours1.mp4",
+   "caption": "Outfit colour combinations: why your outfit looks random. Three colours fighting, and the mistake that sits right by your face.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#mensfashion #outfitcolors #colorcombination #menswear #angeldepartment",
+   "youtube_title": "Why Your Outfit Looks Random: Colours Fighting #mensfashion",
+   "youtube_tags": [
+    "outfit colour combinations men",
+    "why my outfit looks off",
+    "mens colour matching",
+    "mens fashion tips",
+    "angel department"
+   ],
+   "tiktok_title": "Why your outfit looks random",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "revamp_of": "2026-11-24_colours_p1",
+   "rung": 1,
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-10_remix2": {
+   "key": "2026-12-10_remix2",
+   "scheduled_for_et": "2026-12-10T17:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_remix_cologne1.mp4",
+   "caption": "Why does my cologne fade so fast? Most sprays are mostly alcohol, and your nose stops noticing. The fix: a stronger formula, worn lighter.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#cologne #fragrancetips #mensgrooming #menswear #angeldepartment",
+   "youtube_title": "Why Your Cologne Fades Before Lunch #cologne",
+   "youtube_tags": [
+    "why does cologne fade",
+    "how to make cologne last",
+    "eau de toilette vs eau de parfum",
+    "mens fragrance tips",
+    "angel department"
+   ],
+   "tiktok_title": "Why your cologne fades before lunch",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "revamp_of": "2026-11-26_fragrance_p1",
+   "rung": 1,
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-11_tonight": {
+   "key": "2026-12-11_tonight",
+   "scheduled_for_et": "2026-12-12T17:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_colour_rule.mp4",
+   "caption": "Outfit colour combinations men: the three-colour rule. Base, partner, accent, and your shoes count. This winter's base: chocolate brown.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
+   "youtube_title": "Outfit Colour Combinations Men: The 3-Colour Rule #mensfashion",
+   "youtube_tags": [
+    "outfit colour combinations men",
+    "three colour rule men",
+    "what colours go with brown trousers",
+    "mens winter outfits",
+    "angel department"
+   ],
+   "tiktok_title": "Outfit colour combinations: the 3-colour rule",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "hold": false,
+   "file": null,
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 17:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only."
+  },
+  "2026-12-10_original_alt": {
+   "key": "2026-12-10_original_alt",
+   "scheduled_for_et": "2026-12-10T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-10_original_colour_rule_althook.mp4",
+   "caption": "Outfit colour combinations men: count the colours you're wearing. More than three? Here's the rule.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#outfitcolors #mensfashion #chocolatebrown #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-11_remix1": {
+   "key": "2026-12-11_remix1",
+   "scheduled_for_et": "2026-12-11T11:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_colours2.mp4",
+   "caption": "What colours suit me? The 30-second wrist and paper test, then the 60/30/10 rule to turn them into an outfit.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#whatcolourssuitme #undertone #mensfashion #menswear #angeldepartment",
+   "youtube_title": "What Colours Suit Me? The 30-Second Test #mensfashion",
+   "youtube_tags": [
+    "what colours suit me men",
+    "undertone test",
+    "60 30 10 rule outfit",
+    "mens colour guide",
+    "angel department"
+   ],
+   "tiktok_title": "What colours suit me? The 30-second test",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "revamp_of": "2026-11-25_colours_p2",
+   "rung": 1,
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-11_remix2": {
+   "key": "2026-12-11_remix2",
+   "scheduled_for_et": "2026-12-11T17:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_remix_fit1.mp4",
+   "caption": "How clothes should fit men: people guess what you earn from your fit. The study, the spots that give you away, and the one nobody checks.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howclothesshouldfit #mensfit #mensfashion #menswear #angeldepartment",
+   "youtube_title": "How Clothes Should Fit Men: The Spots That Give You Away #mensfashion",
+   "youtube_tags": [
+    "how clothes should fit men",
+    "tailored vs off the rack",
+    "trousers too long",
+    "mens fit guide",
+    "angel department"
+   ],
+   "tiktok_title": "How clothes should fit: the spots that give you away",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "revamp_of": "2026-11-23_fit_p1",
+   "rung": 1,
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-12_broad": {
+   "key": "2026-12-12_broad",
+   "scheduled_for_et": "2026-12-12T11:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_cologne_room.mp4",
+   "caption": "How to wear cologne: pick the strength by the room, not the bottle. Day, office, date night: three levels.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "How to Wear Cologne: Pick the Strength by the Room #cologne",
+   "youtube_tags": [
+    "how to wear cologne",
+    "how many sprays of cologne",
+    "cologne for the office",
+    "eau de parfum for date night",
+    "angel department"
+   ],
+   "tiktok_title": "How to wear cologne: strength by the room",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "hold": false,
+   "file": null,
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 11:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only."
+  },
+  "2026-12-11_original_alt": {
+   "key": "2026-12-11_original_alt",
+   "scheduled_for_et": "2026-12-11T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_original_cologne_room_althook.mp4",
+   "caption": "How to wear cologne: too loud at the office, too quiet on a date? Wrong strength for the room.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#howtowearcologne #cologne #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-12_remix1": {
+   "key": "2026-12-12_remix1",
+   "scheduled_for_et": "2026-12-12T11:30",
+   "format": "reel",
+   "kind": "remix",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_remix_cologne2.mp4",
+   "caption": "Cologne dupes vs perfume oil: your $200 bottle has a $50 twin, and a third option that lasts longer than both.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#colognedupes #perfumeoil #fragrancetips #menswear #angeldepartment",
+   "youtube_title": "Cologne Dupes vs Perfume Oil: The 3 Levels #cologne",
+   "youtube_tags": [
+    "cologne dupes",
+    "perfume oil vs cologne",
+    "how to make fragrance last",
+    "mens fragrance tips",
+    "angel department"
+   ],
+   "tiktok_title": "Cologne dupes vs perfume oil",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "revamp_of": "2026-11-27_fragrance_p2",
+   "rung": 1,
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
+  },
+  "2026-12-12_conversion": {
+   "key": "2026-12-12_conversion",
+   "scheduled_for_et": "2026-12-12T19:30",
+   "format": "reel",
+   "kind": "original",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-11_v2_holiday_party.mp4",
+   "caption": "What to wear to a holiday party, men: read the invite, then pick your level. Friends, the office, cocktail. Same trousers.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
+   "youtube_title": "What to Wear to a Holiday Party, Men: 3 Levels #mensfashion",
+   "youtube_tags": [
+    "what to wear to a holiday party men",
+    "office christmas party outfit men",
+    "cocktail attire men",
+    "mens holiday outfits",
+    "angel department"
+   ],
+   "tiktok_title": "What to wear to a holiday party: 3 levels",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "hold": false,
+   "file": null,
+   "posted_note": "APPROVED by owner Dec 11 ~9 PM ET: post Dec 12 at 19:30 ET as a normal reel on TikTok, Instagram and YouTube. Final cut Dec 11 ~9:30 PM ET: still founder card without captions, energetic brand line, logo ending, store colours only."
+  },
+  "2026-12-12_original_alt": {
+   "key": "2026-12-12_original_alt",
+   "scheduled_for_et": "2026-12-12T20:30",
+   "format": "reel",
+   "kind": "original_alt",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-12_original_holiday_party_althook.mp4",
+   "caption": "What to wear to a holiday party, men: one pair of trousers covers friends, the office and cocktail. Here's what changes.\n\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: link on my page.\n\n#holidaypartyoutfit #whattowear #mensfashion #menswear #angeldepartment",
+   "youtube_title": "",
+   "youtube_tags": "",
+   "tiktok_title": "",
+   "instagram_mode": "normal",
+   "posted_to": {
+    "tiktok": "skipped",
+    "instagram": "skipped",
+    "youtube": "skipped"
+   },
+   "hold": true,
+   "posted_note": "SUPERSEDED (owner Dec 11): old short format. Not posted."
   }
+ }
 }
