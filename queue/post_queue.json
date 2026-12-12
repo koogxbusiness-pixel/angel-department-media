@@ -441,7 +441,7 @@
    "key": "2026-12-12_carousel_01",
    "format": "carousel",
    "kind": "carousel",
-   "post_now": true,
+   "post_now": false,
    "scheduled_for_et": "2026-12-12T02:00",
    "platforms": [
     "instagram",
@@ -460,8 +460,8 @@
     "tiktok": null,
     "youtube": "skipped"
    },
-   "hold": false,
-   "posted_note": "OWNER Dec 12 ~1:45 AM ET: post NOW. Instagram this one time only; all future carousels go to TikTok only."
+   "hold": true,
+   "posted_note": "OWNER Dec 12 ~1:45 AM ET: post NOW. Instagram this one time only; all future carousels go to TikTok only. ON HOLD (owner Dec 12 ~2 AM): Jacket 222 is waist-length; looks 01 and 03 are being redrawn."
   }
  }
 }
