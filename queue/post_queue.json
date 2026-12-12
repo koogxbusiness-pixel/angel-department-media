@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-11T22:45-05:00",
+ "updated": "2026-12-12T01:50-05:00",
  "items": {
   "2026-12-10_remix1": {
    "key": "2026-12-10_remix1",
@@ -436,6 +436,32 @@
    "hold": false,
    "file": null,
    "posted_note": "STRUCTURE TEST (owner, Dec 11 ~10:30 PM ET): structure B (result first). Post as a normal reel on TikTok, Instagram and YouTube."
+  },
+  "2026-12-12_carousel_01": {
+   "key": "2026-12-12_carousel_01",
+   "format": "carousel",
+   "kind": "carousel",
+   "post_now": true,
+   "scheduled_for_et": "2026-12-12T02:00",
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "carousel_urls": [
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/c01/slide1.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/c01/slide2.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/c01/slide3.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/c01/slide4.png",
+    "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/carousels/c01/slide5.png"
+   ],
+   "caption": "Four looks. Three colours, max.\n\nEach piece has an ID, not a name. Trouser 001, Polo 111, Jacket 222, Henley 002, Tee 001.\n\nFirst drop: February 4, 2027, 4:44 PM ET. Every drop is limited. Early access: angeldepartment.com, link on my page.\n\n#menswear #outfitideas #mensoutfits #angeldepartment #wideleg",
+   "posted_to": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": "skipped"
+   },
+   "hold": false,
+   "posted_note": "OWNER Dec 12 ~1:45 AM ET: post NOW. Instagram this one time only; all future carousels go to TikTok only."
   }
  }
 }
