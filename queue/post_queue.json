@@ -1,0 +1,5 @@
+{
+ "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
+ "updated": "2026-12-15T07:50-05:00",
+ "items": {}
+}
