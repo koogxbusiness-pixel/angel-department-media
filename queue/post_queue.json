@@ -3,9 +3,9 @@
  "updated": "2026-12-19T08:10-05:00",
  "items": {
   "2026-12-19_v007_pleats_not_dad": {
-   "hold": true,
-   "hold_reason": "TEST VIDEO for owner review (Dec 18 rule: nothing is scheduled until the owner approves). Owner: clear hold and set scheduled_for_et to post it. v2 replaces v1: sales ending removed (needs owner authorisation per Dec 19 QC rules).",
-   "scheduled_for_et": null,
+   "hold": false,
+   "hold_reason": "Owner approved V007 v2 on Dec 19 ('looks amazing, start posting').",
+   "scheduled_for_et": "2026-12-20T17:30",
    "proposed_slot_et": "2026-12-20T17:30",
    "format": "reel",
    "slot": "adaptive QC v2.1 (no sales ending)",
