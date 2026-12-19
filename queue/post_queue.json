@@ -1,101 +1,105 @@
 {
- "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-19T08:10-05:00",
- "items": {
-  "2026-12-19_v007_pleats_not_dad": {
-   "hold": false,
-   "hold_reason": "Owner approved V007 v2 on Dec 19 ('looks amazing, start posting').",
-   "scheduled_for_et": "2026-12-20T17:30",
-   "proposed_slot_et": "2026-12-20T17:30",
-   "format": "reel",
-   "slot": "adaptive QC v2.1 (no sales ending)",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v007_pleats_not_dad.mp4",
-   "carousel_urls": [],
-   "caption": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
-   "youtube_title": "Pleated trousers without the dad look: 3 things to check",
-   "youtube_tags": [
-    "pleated trousers men",
-    "pleated pants",
-    "high rise trousers",
-    "wide leg trousers men",
-    "menswear"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   }
-  },
-  "2026-12-19_v010_tonal_layers": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2026-12-20T11:30",
-   "format": "reel",
-   "slot": "unaware / exploratory",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v010_tonal_layers.mp4",
-   "carousel_urls": [],
-   "caption": "Warm on warm.\n#tonaldressing #mensstyle #menswear #quietstyle #angeldepartment",
-   "youtube_title": "Warm on warm",
-   "youtube_tags": [
-    "tonal outfit men",
-    "menswear",
-    "quiet style",
-    "men's style",
-    "brown trousers"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19."
-  },
-  "2026-12-19_v008_shoulder_seam": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2026-12-20T15:30",
-   "format": "reel",
-   "slot": "problem-aware",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v008_shoulder_seam.mp4",
-   "carousel_urls": [],
-   "caption": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n#mensstyle #howtofit #shirtfit #menswear #angeldepartment",
-   "youtube_title": "Why your shirt looks off: check one stitch",
-   "youtube_tags": [
-    "shirt fit men",
-    "shoulder seam fit",
-    "how shirt should fit",
-    "menswear",
-    "men's style tips"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19."
-  },
-  "2026-12-19_v009_brown_three_tops": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2026-12-20T19:30",
-   "format": "reel",
-   "slot": "solution-aware",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v009_brown_three_tops.mp4",
-   "carousel_urls": [],
-   "caption": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n#whattowearwith #brownpants #mensoutfits #menswear #angeldepartment",
-   "youtube_title": "One chocolate trouser, three tops",
-   "youtube_tags": [
-    "what to wear with brown trousers",
-    "brown pants outfit men",
-    "men's outfit ideas",
-    "menswear"
-   ],
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19."
+  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
+  "updated": "2026-12-19T08:10-05:00",
+  "items": {
+    "2026-12-19_v007_pleats_not_dad": {
+      "hold": false,
+      "hold_reason": "Owner approved V007 v2 on Dec 19 ('looks amazing, start posting').",
+      "scheduled_for_et": "2026-12-20T17:30",
+      "proposed_slot_et": "2026-12-20T17:30",
+      "format": "reel",
+      "slot": "adaptive QC v2.1 (no sales ending)",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v007_pleats_not_dad.mp4",
+      "carousel_urls": [],
+      "caption": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
+      "youtube_title": "Pleated trousers without the dad look: 3 things to check",
+      "youtube_tags": [
+        "pleated trousers men",
+        "pleated pants",
+        "high rise trousers",
+        "wide leg trousers men",
+        "menswear"
+      ],
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      },
+      "youtube_description": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access"
+    },
+    "2026-12-19_v010_tonal_layers": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-20T11:30",
+      "format": "reel",
+      "slot": "unaware / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v010_tonal_layers.mp4",
+      "carousel_urls": [],
+      "caption": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#tonaldressing #mensstyle #menswear #quietstyle #angeldepartment",
+      "youtube_title": "Warm on warm",
+      "youtube_tags": [
+        "tonal outfit men",
+        "menswear",
+        "quiet style",
+        "men's style",
+        "brown trousers"
+      ],
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access"
+    },
+    "2026-12-19_v008_shoulder_seam": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-20T15:30",
+      "format": "reel",
+      "slot": "problem-aware",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v008_shoulder_seam.mp4",
+      "carousel_urls": [],
+      "caption": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#mensstyle #howtofit #shirtfit #menswear #angeldepartment",
+      "youtube_title": "Why your shirt looks off: check one stitch",
+      "youtube_tags": [
+        "shirt fit men",
+        "shoulder seam fit",
+        "how shirt should fit",
+        "menswear",
+        "men's style tips"
+      ],
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access"
+    },
+    "2026-12-19_v009_brown_three_tops": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-20T19:30",
+      "format": "reel",
+      "slot": "solution-aware",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v009_brown_three_tops.mp4",
+      "carousel_urls": [],
+      "caption": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#whattowearwith #brownpants #mensoutfits #menswear #angeldepartment",
+      "youtube_title": "One chocolate trouser, three tops",
+      "youtube_tags": [
+        "what to wear with brown trousers",
+        "brown pants outfit men",
+        "men's outfit ideas",
+        "menswear"
+      ],
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access"
+    }
   }
- }
 }
