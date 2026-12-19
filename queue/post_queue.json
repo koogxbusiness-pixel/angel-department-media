@@ -4,14 +4,14 @@
  "items": {
   "2026-12-19_v007_pleats_not_dad": {
    "hold": true,
-   "hold_reason": "TEST VIDEO for owner review (Dec 18 rule: nothing is scheduled until the owner approves). Owner: clear hold and set scheduled_for_et to post it.",
+   "hold_reason": "TEST VIDEO for owner review (Dec 18 rule: nothing is scheduled until the owner approves). Owner: clear hold and set scheduled_for_et to post it. v2 replaces v1: sales ending removed (needs owner authorisation per Dec 19 QC rules).",
    "scheduled_for_et": null,
    "proposed_slot_et": "2026-12-20T17:30",
    "format": "reel",
-   "slot": "brand-first (Pipeline V2)",
+   "slot": "adaptive QC v2.1 (no sales ending)",
    "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v007_pleats_not_dad.mp4",
    "carousel_urls": [],
-   "caption": "Pleated trousers men: how to wear pleats without the dad look.\nAngel Department is a men's clothing brand. We make these videos because looking right starts before you buy anything from anyone, so we teach men how to get it right first.\nTrouser 001 is designed with double forward pleats, a high rise and a wide straight leg. First drop February 4. Join the waitlist: link in bio.\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
+   "caption": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
    "youtube_title": "Pleated trousers without the dad look: 3 things to check",
    "youtube_tags": [
     "pleated trousers men",
