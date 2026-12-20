@@ -1,181 +1,541 @@
 {
- "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-20T08:40-05:00",
- "items": {
-  "2026-12-19_v007_pleats_not_dad": {
-   "hold": false,
-   "hold_reason": "Owner approved V007 v2 on Dec 19 ('looks amazing, start posting').",
-   "scheduled_for_et": "2026-12-20T17:30",
-   "proposed_slot_et": "2026-12-20T17:30",
-   "format": "reel",
-   "slot": "adaptive QC v2.1 (no sales ending)",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v007_pleats_not_dad.mp4",
-   "carousel_urls": [],
-   "caption": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
-   "youtube_title": "Pleated trousers without the dad look: 3 things to check",
-   "youtube_tags": [
-    "pleated trousers men",
-    "pleated pants",
-    "high rise trousers",
-    "wide leg trousers men",
-    "menswear"
-   ],
-   "posted_to": {
-    "tiktok": "scheduled",
-    "instagram": "scheduled",
-    "youtube": "scheduled"
-   },
-   "youtube_description": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
-  },
-  "2026-12-19_v010_tonal_layers": {
-   "hold": true,
-   "hold_reason": "Owner rejected the atmospheric narration style (Dec 19). Do not post.",
-   "scheduled_for_et": "2026-12-20T11:30",
-   "format": "reel",
-   "slot": "unaware / exploratory",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v010_tonal_layers.mp4",
-   "carousel_urls": [],
-   "caption": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#tonaldressing #mensstyle #menswear #quietstyle #angeldepartment",
-   "youtube_title": "Warm on warm",
-   "youtube_tags": [
-    "tonal outfit men",
-    "menswear",
-    "quiet style",
-    "men's style",
-    "brown trousers"
-   ],
-   "posted_to": {
-    "tiktok": "scheduled",
-    "instagram": "scheduled",
-    "youtube": "scheduled"
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
-   "youtube_description": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403). WARNING: the poster scheduled V010 before the 10:40 AM hold landed. It is live-scheduled for Dec 20 11:30 AM on all three apps; the owner was notified to unschedule it."
-  },
-  "2026-12-19_v008_shoulder_seam": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2026-12-20T15:30",
-   "format": "reel",
-   "slot": "problem-aware",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v008_shoulder_seam.mp4",
-   "carousel_urls": [],
-   "caption": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#mensstyle #howtofit #shirtfit #menswear #angeldepartment",
-   "youtube_title": "Why your shirt looks off: check one stitch",
-   "youtube_tags": [
-    "shirt fit men",
-    "shoulder seam fit",
-    "how shirt should fit",
-    "menswear",
-    "men's style tips"
-   ],
-   "posted_to": {
-    "tiktok": "scheduled",
-    "instagram": "scheduled",
-    "youtube": "scheduled"
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
-   "youtube_description": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
-  },
-  "2026-12-19_v009_brown_three_tops": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2026-12-20T19:30",
-   "format": "reel",
-   "slot": "solution-aware",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v009_brown_three_tops.mp4",
-   "carousel_urls": [],
-   "caption": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#whattowearwith #brownpants #mensoutfits #menswear #angeldepartment",
-   "youtube_title": "One chocolate trouser, three tops",
-   "youtube_tags": [
-    "what to wear with brown trousers",
-    "brown pants outfit men",
-    "men's outfit ideas",
-    "menswear"
-   ],
-   "posted_to": {
-    "tiktok": "scheduled",
-    "instagram": "scheduled",
-    "youtube": "scheduled"
-   },
-   "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
-   "youtube_description": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
-  },
-  "2026-12-20_v013_military_tuck": {
-   "hold": false,
-   "hold_reason": "All gates PASS (R1, R2, B, C, D) and qa_video PASS; owner authorised posting of fully-passed videos.",
-   "scheduled_for_et": "2026-12-21T11:30",
-   "format": "reel",
-   "slot": "problem-aware / structured",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v013_military_tuck.mp4",
-   "carousel_urls": [],
-   "caption": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#militarytuck #mensstyle #menswear #styletips #angeldepartment",
-   "youtube_title": "Why your tucked shirt puffs out (and the military tuck)",
-   "youtube_tags": [
-    "military tuck",
-    "how to tuck in a shirt",
-    "shirt tuck men",
-    "menswear",
-    "men's style tips"
-   ],
-   "youtube_description": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   }
-  },
-  "2026-12-20_v011_third_piece": {
-   "hold": true,
-   "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (figure size / label legibility), so the rules require escalation. After the fix, the independent final review passed it (7.5/10) and judged the issue resolved. Owner: say 'post V011' to release.",
-   "scheduled_for_et": "2026-12-21T17:30",
-   "format": "reel",
-   "slot": "unaware / structured",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v011_third_piece.mp4",
-   "carousel_urls": [],
-   "caption": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#threepiecerule #mensstyle #menswear #layering #angeldepartment",
-   "youtube_title": "The three-piece rule: one piece changes the whole outfit",
-   "youtube_tags": [
-    "three piece rule",
-    "layering men",
-    "men's outfit ideas",
-    "menswear",
-    "how to dress better men"
-   ],
-   "youtube_description": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   }
-  },
-  "2026-12-20_v012_quiet_signals": {
-   "hold": true,
-   "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (the 8 IN 10 caption was covered at 0-3 s), so the rules require escalation. After the fix, the independent final review passed it (8/10) and confirmed the number is readable. Owner: say 'post V012' to release.",
-   "scheduled_for_et": "2026-12-21T19:30",
-   "format": "reel",
-   "slot": "unaware / exploratory",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v012_quiet_signals.mp4",
-   "carousel_urls": [],
-   "caption": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#quietluxury #nologo #mensstyle #menswear #angeldepartment",
-   "youtube_title": "Why the most expensive pairs go quiet on logos",
-   "youtube_tags": [
-    "quiet luxury men",
-    "no logo clothing",
-    "men's style",
-    "menswear",
-    "how to look expensive men"
-   ],
-   "youtube_description": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   }
+  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
+  "updated": "2026-12-20T08:40-05:00",
+  "items": {
+    "2026-12-19_v007_pleats_not_dad": {
+      "hold": false,
+      "hold_reason": "Owner approved V007 v2 on Dec 19 ('looks amazing, start posting').",
+      "scheduled_for_et": "2026-12-20T17:30",
+      "proposed_slot_et": "2026-12-20T17:30",
+      "format": "reel",
+      "slot": "adaptive QC v2.1 (no sales ending)",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v007_pleats_not_dad.mp4",
+      "carousel_urls": [],
+      "caption": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#pleatedtrousers #mensstyle #menswear #tailoring #angeldepartment",
+      "youtube_title": "Pleated trousers without the dad look: 3 things to check",
+      "youtube_tags": [
+        "pleated trousers men",
+        "pleated pants",
+        "high rise trousers",
+        "wide leg trousers men",
+        "menswear"
+      ],
+      "posted_to": {
+        "tiktok": "scheduled",
+        "instagram": "scheduled",
+        "youtube": "scheduled"
+      },
+      "youtube_description": "Pleated trousers men: how to wear pleats without the dad look.\nThree decisions to check: where the fold sits, the rise, and the leg.\nAngel Department is a men's clothing brand. Trouser 001 is designed with double forward pleats, a high rise and a wide straight leg.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
+    },
+    "2026-12-19_v010_tonal_layers": {
+      "hold": true,
+      "hold_reason": "Owner rejected the atmospheric narration style (Dec 19). Do not post.",
+      "scheduled_for_et": "2026-12-20T11:30",
+      "format": "reel",
+      "slot": "unaware / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v010_tonal_layers.mp4",
+      "carousel_urls": [],
+      "caption": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#tonaldressing #mensstyle #menswear #quietstyle #angeldepartment",
+      "youtube_title": "Warm on warm",
+      "youtube_tags": [
+        "tonal outfit men",
+        "menswear",
+        "quiet style",
+        "men's style",
+        "brown trousers"
+      ],
+      "posted_to": {
+        "tiktok": "scheduled",
+        "instagram": "scheduled",
+        "youtube": "scheduled"
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "Warm on warm.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403). WARNING: the poster scheduled V010 before the 10:40 AM hold landed. It is live-scheduled for Dec 20 11:30 AM on all three apps; the owner was notified to unschedule it."
+    },
+    "2026-12-19_v008_shoulder_seam": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-20T15:30",
+      "format": "reel",
+      "slot": "problem-aware",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v008_shoulder_seam.mp4",
+      "carousel_urls": [],
+      "caption": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#mensstyle #howtofit #shirtfit #menswear #angeldepartment",
+      "youtube_title": "Why your shirt looks off: check one stitch",
+      "youtube_tags": [
+        "shirt fit men",
+        "shoulder seam fit",
+        "how shirt should fit",
+        "menswear",
+        "men's style tips"
+      ],
+      "posted_to": {
+        "tiktok": "scheduled",
+        "instagram": "scheduled",
+        "youtube": "scheduled"
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "Your shirt looks off and you can't say why? Check the shoulder seam. Five-second mirror test inside.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
+    },
+    "2026-12-19_v009_brown_three_tops": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-20T19:30",
+      "format": "reel",
+      "slot": "solution-aware",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-19_v009_brown_three_tops.mp4",
+      "carousel_urls": [],
+      "caption": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#whattowearwith #brownpants #mensoutfits #menswear #angeldepartment",
+      "youtube_title": "One chocolate trouser, three tops",
+      "youtube_tags": [
+        "what to wear with brown trousers",
+        "brown pants outfit men",
+        "men's outfit ideas",
+        "menswear"
+      ],
+      "posted_to": {
+        "tiktok": "scheduled",
+        "instagram": "scheduled",
+        "youtube": "scheduled"
+      },
+      "note": "Passed all QC gates (pipeline v2.1) and owner authorised posting of fully-passed videos on Dec 19.",
+      "youtube_description": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
+    },
+    "2026-12-20_v013_military_tuck": {
+      "hold": false,
+      "hold_reason": "All gates PASS (R1, R2, B, C, D) and qa_video PASS; owner authorised posting of fully-passed videos.",
+      "scheduled_for_et": "2026-12-21T11:30",
+      "format": "reel",
+      "slot": "problem-aware / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v013_military_tuck.mp4",
+      "carousel_urls": [],
+      "caption": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#militarytuck #mensstyle #menswear #styletips #angeldepartment",
+      "youtube_title": "Why your tucked shirt puffs out (and the military tuck)",
+      "youtube_tags": [
+        "military tuck",
+        "how to tuck in a shirt",
+        "shirt tuck men",
+        "menswear",
+        "men's style tips"
+      ],
+      "youtube_description": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-20_v011_third_piece": {
+      "hold": true,
+      "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (figure size / label legibility), so the rules require escalation. After the fix, the independent final review passed it (7.5/10) and judged the issue resolved. Owner: say 'post V011' to release.",
+      "scheduled_for_et": "2026-12-21T17:30",
+      "format": "reel",
+      "slot": "unaware / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v011_third_piece.mp4",
+      "carousel_urls": [],
+      "caption": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#threepiecerule #mensstyle #menswear #layering #angeldepartment",
+      "youtube_title": "The three-piece rule: one piece changes the whole outfit",
+      "youtube_tags": [
+        "three piece rule",
+        "layering men",
+        "men's outfit ideas",
+        "menswear",
+        "how to dress better men"
+      ],
+      "youtube_description": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-20_v012_quiet_signals": {
+      "hold": true,
+      "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (the 8 IN 10 caption was covered at 0-3 s), so the rules require escalation. After the fix, the independent final review passed it (8/10) and confirmed the number is readable. Owner: say 'post V012' to release.",
+      "scheduled_for_et": "2026-12-21T19:30",
+      "format": "reel",
+      "slot": "unaware / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v012_quiet_signals.mp4",
+      "carousel_urls": [],
+      "caption": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#quietluxury #nologo #mensstyle #menswear #angeldepartment",
+      "youtube_title": "Why the most expensive pairs go quiet on logos",
+      "youtube_tags": [
+        "quiet luxury men",
+        "no logo clothing",
+        "men's style",
+        "menswear",
+        "how to look expensive men"
+      ],
+      "youtube_description": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-22_v014_rise_frustration": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-22T11:30",
+      "format": "reel",
+      "slot": "problem / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-22_v014_rise_frustration.mp4",
+      "carousel_urls": [],
+      "caption": "Everything fits, but the outfit still looks off? Check where your waistband sits. Low rise makes legs look shorter; a higher rise gives the length back.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #fitcheck #highrise",
+      "youtube_title": "Why your outfit looks off even when everything fits",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "high rise trousers",
+        "fit check",
+        "outfit ideas"
+      ],
+      "youtube_description": "Everything fits, but the outfit still looks off? Check where your waistband sits. Low rise makes legs look shorter; a higher rise gives the length back.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-22_v015_dinner_direct": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-22T17:30",
+      "format": "reel",
+      "slot": "solution / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-22_v015_dinner_direct.mp4",
+      "carousel_urls": [],
+      "caption": "Casual dinner, chocolate brown trousers: two good ways to wear them, and when to pick each. Ivory for bright and early, oxblood for dark and late.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #dinneroutfit #outfitideas",
+      "youtube_title": "Two ways to wear brown trousers to dinner",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "brown trousers",
+        "dinner outfit",
+        "outfit ideas"
+      ],
+      "youtube_description": "Casual dinner, chocolate brown trousers: two good ways to wear them, and when to pick each. Ivory for bright and early, oxblood for dark and late.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-23_v016_waistband_visual": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-23T11:30",
+      "format": "reel",
+      "slot": "product / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-23_v016_waistband_visual.mp4",
+      "carousel_urls": [],
+      "caption": "Shirt out, a good pair of trousers. Shirt in, there it is. The Trouser 001 waistband detail. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #nologo #tailoring #fashiondesign",
+      "youtube_title": "The trouser detail most people never see",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "tailored trousers",
+        "no logo clothing",
+        "fashion design"
+      ],
+      "youtube_description": "Shirt out, a good pair of trousers. Shirt in, there it is. The Trouser 001 waistband detail. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-23_v017_three_piece_challenge": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-23T17:30",
+      "format": "reel",
+      "slot": "solution / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-23_v017_three_piece_challenge.mp4",
+      "carousel_urls": [],
+      "caption": "Three pieces. Can they look planned? Ivory trouser, black tee, chocolate jacket. Pre-production renders. Challenge two is next.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #outfitformula #capsulewardrobe",
+      "youtube_title": "Can three pieces look planned?",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "outfit ideas",
+        "capsule wardrobe",
+        "outfit formula"
+      ],
+      "youtube_description": "Three pieces. Can they look planned? Ivory trouser, black tee, chocolate jacket. Pre-production renders. Challenge two is next.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-24_v018_smart_casual_friends": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-24T11:30",
+      "format": "reel",
+      "slot": "problem / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-24_v018_smart_casual_friends.mp4",
+      "carousel_urls": [],
+      "caption": "Three friends, one text: smart casual. Nobody got it wrong. Pick one dressy piece, one relaxed piece, and walk in like you meant it.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #smartcasual #mensstyle #dresscode",
+      "youtube_title": "What smart casual actually means",
+      "youtube_tags": [
+        "menswear",
+        "smart casual",
+        "men's style",
+        "dress code",
+        "outfit ideas"
+      ],
+      "youtube_description": "Three friends, one text: smart casual. Nobody got it wrong. Pick one dressy piece, one relaxed piece, and walk in like you meant it.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-24_v019_five_pieces_six_outfits": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-24T17:30",
+      "format": "reel",
+      "slot": "product / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-24_v019_five_pieces_six_outfits.mp4",
+      "carousel_urls": [],
+      "caption": "Five pieces, six full outfits. Pre-production renders of Trouser 001, Polo 111, Henley 002 and Jacket 222.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #capsulewardrobe #mensstyle #nologo",
+      "youtube_title": "Five pieces, six outfits",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "capsule wardrobe",
+        "outfit ideas",
+        "no logo clothing"
+      ],
+      "youtube_description": "Five pieces, six full outfits. Pre-production renders of Trouser 001, Polo 111, Henley 002 and Jacket 222.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-25_v020_two_colour_challenge": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-25T11:30",
+      "format": "reel",
+      "slot": "solution / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-25_v020_two_colour_challenge.mp4",
+      "carousel_urls": [],
+      "caption": "Two colours, chocolate brown and warm ivory. How many outfits? Four. Which one are you wearing first? Pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #outfitideas #colourcombo",
+      "youtube_title": "How many outfits from two colours?",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "outfit ideas",
+        "colour combinations",
+        "brown and cream"
+      ],
+      "youtube_description": "Two colours, chocolate brown and warm ivory. How many outfits? Four. Which one are you wearing first? Pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-25_v021_ordinary_tuesday": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-25T17:30",
+      "format": "reel",
+      "slot": "solution / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-25_v021_ordinary_tuesday.mp4",
+      "carousel_urls": [],
+      "caption": "Nothing's happening today. You can still dress like something might. One outfit from the first coffee to the last call. Pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #everydaystyle #outfitideas",
+      "youtube_title": "Dress for an ordinary Tuesday",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "everyday outfit",
+        "outfit ideas",
+        "capsule wardrobe"
+      ],
+      "youtube_description": "Nothing's happening today. You can still dress like something might. One outfit from the first coffee to the last call. Pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-26_v022_rise_observation": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-26T11:30",
+      "format": "reel",
+      "slot": "problem / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-26_v022_rise_observation.mp4",
+      "carousel_urls": [],
+      "caption": "One line on your body decides how tall your outfit looks: your waistband. Same man, same shoes, low rise vs high rise.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #fitcheck #highrise",
+      "youtube_title": "The one line that decides how tall your outfit looks",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "high rise trousers",
+        "fit check",
+        "proportion"
+      ],
+      "youtube_description": "One line on your body decides how tall your outfit looks: your waistband. Same man, same shoes, low rise vs high rise.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-26_v023_dinner_story": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-26T17:30",
+      "format": "reel",
+      "slot": "solution / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-26_v023_dinner_story.mp4",
+      "carousel_urls": [],
+      "caption": "He has dinner at eight, two tops on the bed, and the room decides. Same trouser, two dinners.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #dinneroutfit #outfitideas",
+      "youtube_title": "Dinner at eight: which top, and why the room decides",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "brown trousers",
+        "dinner outfit",
+        "outfit ideas"
+      ],
+      "youtube_description": "He has dinner at eight, two tops on the bed, and the room decides. Same trouser, two dinners.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-27_v024_waistband_explained": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-27T11:30",
+      "format": "reel",
+      "slot": "product / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-27_v024_waistband_explained.mp4",
+      "carousel_urls": [],
+      "caption": "The detail most people never see: Trouser 001's asymmetrical waistband, side adjusters and double forward pleats. No logos. Just fit. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #nologo #tailoring #fashiondesign",
+      "youtube_title": "Trouser 001 waistband explained",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "tailored trousers",
+        "no logo clothing",
+        "fashion design"
+      ],
+      "youtube_description": "The detail most people never see: Trouser 001's asymmetrical waistband, side adjusters and double forward pleats. No logos. Just fit. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-27_v025_development_update": {
+      "hold": true,
+      "hold_reason": "Brand gate: mentions waitlist and first-drop date in the audience-building block, needs owner decision (sales_authorized). Also uses text cards only.",
+      "scheduled_for_et": "2026-12-27T17:30",
+      "format": "reel",
+      "slot": "most / exploratory",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-27_v025_development_update.mp4",
+      "carousel_urls": [],
+      "caption": "Where Angel Department actually is, about six weeks before the first drop: what's done, what isn't, and what's next. No samples yet; all images are pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #clothingbrand #behindthescenes #nologo",
+      "youtube_title": "Where Angel Department actually is before the first drop",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "clothing brand",
+        "behind the scenes",
+        "no logo clothing"
+      ],
+      "youtube_description": "Where Angel Department actually is, about six weeks before the first drop: what's done, what isn't, and what's next. No samples yet; all images are pre-production renders.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-28_v026_rise_puzzle": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-28T11:30",
+      "format": "reel",
+      "slot": "problem / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-28_v026_rise_puzzle.mp4",
+      "carousel_urls": [],
+      "caption": "Same man. Same shirt. Same shoes. One looks taller, and it isn't the shoes. What changed?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #fitcheck #highrise",
+      "youtube_title": "Same man, same shirt, same shoes: what changed?",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "high rise trousers",
+        "fit check",
+        "proportion"
+      ],
+      "youtube_description": "Same man. Same shirt. Same shoes. One looks taller, and it isn't the shoes. What changed?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-28_v027_waistband_choice": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-28T15:30",
+      "format": "reel",
+      "slot": "product / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-28_v027_waistband_choice.mp4",
+      "carousel_urls": [],
+      "caption": "You decide when anyone sees the waistband. Hide it with a knit out, or show it tucked in. Same trouser, one move. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #nologo #tailoring #fashiondesign",
+      "youtube_title": "Hide it or show it: one trouser, two reads",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "tailored trousers",
+        "no logo clothing",
+        "fashion design"
+      ],
+      "youtube_description": "You decide when anyone sees the waistband. Hide it with a knit out, or show it tucked in. Same trouser, one move. Pre-production render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    },
+    "2026-12-28_v028_dinner_prediction": {
+      "hold": false,
+      "hold_reason": "",
+      "scheduled_for_et": "2026-12-28T19:30",
+      "format": "reel",
+      "slot": "solution / structured",
+      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-28_v028_dinner_prediction.mp4",
+      "carousel_urls": [],
+      "caption": "Ivory polo or oxblood henley with chocolate trousers? Make your pick, then see why either one can be right.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #dinneroutfit #outfitideas",
+      "youtube_title": "Ivory or oxblood with brown trousers? Make your pick",
+      "youtube_tags": [
+        "menswear",
+        "men's style",
+        "brown trousers",
+        "dinner outfit",
+        "outfit ideas"
+      ],
+      "youtube_description": "Ivory polo or oxblood henley with chocolate trousers? Make your pick, then see why either one can be right.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+      "posted_to": {
+        "tiktok": null,
+        "instagram": null,
+        "youtube": null
+      }
+    }
   }
- }
 }
