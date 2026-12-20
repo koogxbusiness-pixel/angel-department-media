@@ -178,8 +178,8 @@
       }
     },
     "2026-12-22_v014_rise_frustration": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-22T11:30",
       "format": "reel",
       "slot": "problem / structured",
@@ -202,8 +202,8 @@
       }
     },
     "2026-12-22_v015_dinner_direct": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-22T17:30",
       "format": "reel",
       "slot": "solution / structured",
@@ -226,8 +226,8 @@
       }
     },
     "2026-12-23_v016_waistband_visual": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-23T11:30",
       "format": "reel",
       "slot": "product / structured",
@@ -250,8 +250,8 @@
       }
     },
     "2026-12-23_v017_three_piece_challenge": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-23T17:30",
       "format": "reel",
       "slot": "solution / exploratory",
@@ -274,8 +274,8 @@
       }
     },
     "2026-12-24_v018_smart_casual_friends": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-24T11:30",
       "format": "reel",
       "slot": "problem / exploratory",
@@ -298,8 +298,8 @@
       }
     },
     "2026-12-24_v019_five_pieces_six_outfits": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-24T17:30",
       "format": "reel",
       "slot": "product / exploratory",
@@ -322,8 +322,8 @@
       }
     },
     "2026-12-25_v020_two_colour_challenge": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-25T11:30",
       "format": "reel",
       "slot": "solution / exploratory",
@@ -346,8 +346,8 @@
       }
     },
     "2026-12-25_v021_ordinary_tuesday": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-25T17:30",
       "format": "reel",
       "slot": "solution / exploratory",
@@ -370,8 +370,8 @@
       }
     },
     "2026-12-26_v022_rise_observation": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-26T11:30",
       "format": "reel",
       "slot": "problem / structured",
@@ -394,8 +394,8 @@
       }
     },
     "2026-12-26_v023_dinner_story": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-26T17:30",
       "format": "reel",
       "slot": "solution / structured",
@@ -418,8 +418,8 @@
       }
     },
     "2026-12-27_v024_waistband_explained": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-27T11:30",
       "format": "reel",
       "slot": "product / structured",
@@ -443,7 +443,7 @@
     },
     "2026-12-27_v025_development_update": {
       "hold": true,
-      "hold_reason": "Brand gate: mentions waitlist and first-drop date in the audience-building block, needs owner decision (sales_authorized). Also uses text cards only.",
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-27T17:30",
       "format": "reel",
       "slot": "most / exploratory",
@@ -466,8 +466,8 @@
       }
     },
     "2026-12-28_v026_rise_puzzle": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-28T11:30",
       "format": "reel",
       "slot": "problem / structured",
@@ -490,8 +490,8 @@
       }
     },
     "2026-12-28_v027_waistband_choice": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-28T15:30",
       "format": "reel",
       "slot": "product / structured",
@@ -514,8 +514,8 @@
       }
     },
     "2026-12-28_v028_dinner_prediction": {
-      "hold": false,
-      "hold_reason": "",
+      "hold": true,
+      "hold_reason": "Owner review Dec 20: rework (model-worn outfit images, brand mention, flag-drop intro, more sfx). Do not post until released.",
       "scheduled_for_et": "2026-12-28T19:30",
       "format": "reel",
       "slot": "solution / structured",
