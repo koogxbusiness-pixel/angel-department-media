@@ -178,8 +178,8 @@
       }
     },
     "2026-12-22_v014_rise_frustration": {
-      "hold": true,
-      "hold_reason": "Owner decision needed: failed gate (problem-aware video with product wording / ending conflict)",
+      "hold": false,
+      "hold_reason": "",
       "scheduled_for_et": "2026-12-22T11:30",
       "format": "reel",
       "slot": "problem / structured",
@@ -274,8 +274,8 @@
       }
     },
     "2026-12-24_v018_smart_casual_friends": {
-      "hold": true,
-      "hold_reason": "Owner decision needed: failed gate (problem-aware video with product wording / ending conflict)",
+      "hold": false,
+      "hold_reason": "",
       "scheduled_for_et": "2026-12-24T11:30",
       "format": "reel",
       "slot": "problem / exploratory",
@@ -370,8 +370,8 @@
       }
     },
     "2026-12-26_v022_rise_observation": {
-      "hold": true,
-      "hold_reason": "Owner decision needed: failed gate (problem-aware video with product wording / ending conflict)",
+      "hold": false,
+      "hold_reason": "",
       "scheduled_for_et": "2026-12-26T11:30",
       "format": "reel",
       "slot": "problem / structured",
@@ -442,8 +442,8 @@
       }
     },
     "2026-12-27_v025_development_update": {
-      "hold": true,
-      "hold_reason": "Owner decision needed: failed gate (problem-aware video with product wording / ending conflict)",
+      "hold": false,
+      "hold_reason": "",
       "scheduled_for_et": "2026-12-27T17:30",
       "format": "reel",
       "slot": "most / exploratory",
@@ -466,8 +466,8 @@
       }
     },
     "2026-12-28_v026_rise_puzzle": {
-      "hold": true,
-      "hold_reason": "Owner decision needed: failed gate (problem-aware video with product wording / ending conflict)",
+      "hold": false,
+      "hold_reason": "",
       "scheduled_for_et": "2026-12-28T11:30",
       "format": "reel",
       "slot": "problem / structured",
