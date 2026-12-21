@@ -105,79 +105,6 @@
       "youtube_description": "One pair of chocolate trousers, three tops, three moods: ivory for contrast, black for calm, oxblood for richness.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
       "posted_note": "Copied by the maker Dec 20 from the poster's POSTER RESULT line on the Morning Page (Dec 19, 10:15-11:00 AM; GitHub write 403)."
     },
-    "2026-12-20_v013_military_tuck": {
-      "hold": false,
-      "hold_reason": "All gates PASS (R1, R2, B, C, D) and qa_video PASS; owner authorised posting of fully-passed videos.",
-      "scheduled_for_et": "2026-12-21T11:30",
-      "format": "reel",
-      "slot": "problem-aware / structured",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v013_military_tuck.mp4",
-      "carousel_urls": [],
-      "caption": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#militarytuck #mensstyle #menswear #styletips #angeldepartment",
-      "youtube_title": "Why your tucked shirt puffs out (and the military tuck)",
-      "youtube_tags": [
-        "military tuck",
-        "how to tuck in a shirt",
-        "shirt tuck men",
-        "menswear",
-        "men's style tips"
-      ],
-      "youtube_description": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-      "posted_to": {
-        "tiktok": "scheduled",
-        "instagram": "scheduled",
-        "youtube": "scheduled"
-      },
-      "posted_note": "POSTER RESULT Dec 20 (Morning Page): scheduled on all three apps for Dec 21 11:30 AM ET."
-    },
-    "2026-12-20_v011_third_piece": {
-      "hold": true,
-      "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (figure size / label legibility), so the rules require escalation. After the fix, the independent final review passed it (7.5/10) and judged the issue resolved. Owner: say 'post V011' to release.",
-      "scheduled_for_et": "2026-12-21T17:30",
-      "format": "reel",
-      "slot": "unaware / structured",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v011_third_piece.mp4",
-      "carousel_urls": [],
-      "caption": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#threepiecerule #mensstyle #menswear #layering #angeldepartment",
-      "youtube_title": "The three-piece rule: one piece changes the whole outfit",
-      "youtube_tags": [
-        "three piece rule",
-        "layering men",
-        "men's outfit ideas",
-        "menswear",
-        "how to dress better men"
-      ],
-      "youtube_description": "Same man, same polo, same trousers. One picture looks dressed, the other looks decided. Stylists call it the three-piece rule: a top and trousers say you got dressed; a third piece says you chose.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-      "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      }
-    },
-    "2026-12-20_v012_quiet_signals": {
-      "hold": true,
-      "hold_reason": "HOLD for owner: stills gate (C) hit its 2-round limit (the 8 IN 10 caption was covered at 0-3 s), so the rules require escalation. After the fix, the independent final review passed it (8/10) and confirmed the number is readable. Owner: say 'post V012' to release.",
-      "scheduled_for_et": "2026-12-21T19:30",
-      "format": "reel",
-      "slot": "unaware / exploratory",
-      "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-20_v012_quiet_signals.mp4",
-      "carousel_urls": [],
-      "caption": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#quietluxury #nologo #mensstyle #menswear #angeldepartment",
-      "youtube_title": "Why the most expensive pairs go quiet on logos",
-      "youtube_tags": [
-        "quiet luxury men",
-        "no logo clothing",
-        "men's style",
-        "menswear",
-        "how to look expensive men"
-      ],
-      "youtube_description": "Researchers counted logos on 120 pairs of sunglasses. Mid-range: more than 8 in 10 had one. The most expensive: about 3 in 10. (Berger & Ward, Journal of Consumer Research, 2010.) Who is your outfit talking to?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
-      "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      }
-    },
     "2026-12-22_v014_rise_frustration": {
       "hold": true,
       "hold_reason": "Compare line says 'nothing else changed' but colour, width and pleats also differ; fix before posting",
@@ -205,7 +132,7 @@
     "2026-12-22_v015_dinner_direct": {
       "hold": false,
       "hold_reason": "",
-      "scheduled_for_et": "2026-12-22T17:30",
+      "scheduled_for_et": "2026-12-21T11:30",
       "format": "reel",
       "slot": "solution / structured",
       "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-22_v015_dinner_direct.mp4",
@@ -229,7 +156,7 @@
     "2026-12-23_v016_waistband_visual": {
       "hold": false,
       "hold_reason": "",
-      "scheduled_for_et": "2026-12-23T11:30",
+      "scheduled_for_et": "2026-12-21T17:30",
       "format": "reel",
       "slot": "product / structured",
       "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-23_v016_waistband_visual.mp4",
@@ -253,7 +180,7 @@
     "2026-12-23_v017_three_piece_challenge": {
       "hold": false,
       "hold_reason": "",
-      "scheduled_for_et": "2026-12-23T17:30",
+      "scheduled_for_et": "2026-12-21T19:30",
       "format": "reel",
       "slot": "solution / exploratory",
       "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-23_v017_three_piece_challenge.mp4",
