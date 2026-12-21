@@ -1,6 +1,6 @@
 {
   "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
-  "updated": "2026-12-20T08:40-05:00",
+  "updated": "2026-12-21T08:20-05:00",
   "items": {
     "2026-12-19_v007_pleats_not_dad": {
       "hold": false,
@@ -124,10 +124,11 @@
       ],
       "youtube_description": "Tucked shirt puffing out over your belt by lunch? It's spare fabric. The military tuck in four steps: tuck in with the trousers open, pinch the side seam and pull it down, fold it back behind the hip on both sides, then close up while the folds are flat.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
       "posted_to": {
-        "tiktok": null,
-        "instagram": null,
-        "youtube": null
-      }
+        "tiktok": "scheduled",
+        "instagram": "scheduled",
+        "youtube": "scheduled"
+      },
+      "posted_note": "POSTER RESULT Dec 20 (Morning Page): scheduled on all three apps for Dec 21 11:30 AM ET."
     },
     "2026-12-20_v011_third_piece": {
       "hold": true,
