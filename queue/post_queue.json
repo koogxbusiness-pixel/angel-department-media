@@ -1,6 +1,6 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-26T07:45-05:00",
+ "updated": "2026-12-26T08:35-05:00",
  "items": {
   "2026-12-22_v014_rise_frustration": {
    "hold": false,
@@ -339,6 +339,81 @@
     "instagram": null,
     "youtube": null
    }
+  },
+  "2026-12-27_v029_the_break": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2026-12-27T11:30",
+   "format": "reel",
+   "slot": "unaware / structured",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-27_v029_the_break.mp4",
+   "carousel_urls": [],
+   "caption": "What's a trouser break? The spot where your trousers meet your shoes has a name.\n\nNo break: the hem just touches the top of the shoe.\nHalf break: the hem rests on the shoe with one small dent at the front.\nFull break: more length, and the fabric folds on the shoe.\n\nThe wider the leg, the more length it can carry; a slim trouser usually looks best shorter. Check yours standing still.\n\nShown: Trouser 001 by Angel Department (pre-production render).\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #angeldepartment #mensstyle #trouserbreak #fitcheck",
+   "youtube_title": "What's a trouser break? No, half or full",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "trouser break",
+    "pant break",
+    "fit check"
+   ],
+   "youtube_description": "What's a trouser break? The spot where your trousers meet your shoes has a name.\n\nNo break: the hem just touches the top of the shoe.\nHalf break: the hem rests on the shoe with one small dent at the front.\nFull break: more length, and the fabric folds on the shoe.\n\nThe wider the leg, the more length it can carry; a slim trouser usually looks best shorter. Check yours standing still.\n\nShown: Trouser 001 by Angel Department (pre-production render).\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "posted_note": "Maker Dec 26: all gates PASS (R1, R2, B, C, D + qa_video). Normal reel on all three apps, AI label on."
+  },
+  "2026-12-27_v030_fitted_loose": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2026-12-27T17:30",
+   "format": "reel",
+   "slot": "unaware / exploratory",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-27_v030_fitted_loose.mp4",
+   "carousel_urls": [],
+   "caption": "Fitted on top, loose on the bottom: seven words behind relaxed outfits that still look put-together.\n\nA big, long top with wide trousers loses the proportions. A shorter close knit or a tucked tee shows your waist and gives the wide leg something to balance against.\n\nWhich half of your outfit is fitted?\n\nShown: Polo 111 with Trouser 001 by Angel Department (pre-production renders). The hoodie is an illustrative render of a generic piece.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#widelegpants #menswear #angeldepartment #mensstyle #outfitformula",
+   "youtube_title": "Fitted on top, loose on the bottom: the wide trouser rule",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "wide leg trousers",
+    "outfit formula",
+    "proportion"
+   ],
+   "youtube_description": "Fitted on top, loose on the bottom: seven words behind relaxed outfits that still look put-together.\n\nA big, long top with wide trousers loses the proportions. A shorter close knit or a tucked tee shows your waist and gives the wide leg something to balance against.\n\nWhich half of your outfit is fitted?\n\nShown: Polo 111 with Trouser 001 by Angel Department (pre-production renders). The hoodie is an illustrative render of a generic piece.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "posted_note": "Maker Dec 26: all gates PASS (R1, R2, B, C, D + qa_video). Normal reel on all three apps, AI label on."
+  },
+  "2026-12-27_v031_master_roll": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2026-12-27T19:30",
+   "format": "reel",
+   "slot": "problem / controlled",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2026-12-27_v031_master_roll.mp4",
+   "carousel_urls": [],
+   "caption": "Rolled sleeves sliding back down? Two quick folds come undone easily. The master roll in four steps:\n\n1. Undo the cuff buttons.\n2. Flip the cuff inside out and pull it up to just below the elbow. Don't fold yet.\n3. Fold the bottom of the inside-out part up until it traps the cuff.\n4. Leave a little of the cuff showing.\n\nContrast inside the cuff? Show just a hint. Illustrations and an illustrative render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#sleeveroll #menswear #angeldepartment #mensstyle #styletips",
+   "youtube_title": "How to roll your sleeves so they stay: the master roll",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "how to roll sleeves",
+    "master roll",
+    "style tips"
+   ],
+   "youtube_description": "Rolled sleeves sliding back down? Two quick folds come undone easily. The master roll in four steps:\n\n1. Undo the cuff buttons.\n2. Flip the cuff inside out and pull it up to just below the elbow. Don't fold yet.\n3. Fold the bottom of the inside-out part up until it traps the cuff.\n4. Leave a little of the cuff showing.\n\nContrast inside the cuff? Show just a hint. Illustrations and an illustrative render.\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "posted_note": "Maker Dec 26: all gates PASS (R1, R2, B, C, D + qa_video). Normal reel on all three apps, AI label on."
   }
  }
 }
