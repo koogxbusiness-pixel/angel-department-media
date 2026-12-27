@@ -1,5 +1,78 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-27T07:55-05:00",
- "items": {}
+ "updated": "2026-12-27T08:40-05:00",
+ "items": {
+  "2027-01-01_v034_brown_in_town": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2027-01-01T11:30",
+   "format": "reel",
+   "slot": "unaware / structured",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-01_v034_brown_in_town.mp4",
+   "carousel_urls": [],
+   "caption": "No brown in town: the old English rule that said brown was for the countryside, and black, navy or grey were for business in town.\n\nStyle writers have called it out of date for years; one menswear history says it no longer held by the 1950s. (A 2016 UK government study still found some investment banks less likely to hire men in brown shoes.)\n\nBrown isn't casual by default. It's just warm. Trouser 001 in Chocolate Brown, pre-production render.\n\nBrown in town: yes or no?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #brownshoes #styletips #angeldepartment",
+   "youtube_title": "No brown in town: the old menswear rule, and why brown won",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "no brown in town",
+    "brown shoes",
+    "style history"
+   ],
+   "youtube_description": "No brown in town: the old English rule that said brown was for the countryside, and black, navy or grey were for business in town.\n\nStyle writers have called it out of date for years; one menswear history says it no longer held by the 1950s. (A 2016 UK government study still found some investment banks less likely to hire men in brown shoes.)\n\nBrown isn't casual by default. It's just warm. Trouser 001 in Chocolate Brown, pre-production render.\n\nBrown in town: yes or no?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #brownshoes #styletips #angeldepartment",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2027-01-01_v032_bottom_button": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2027-01-01T17:30",
+   "format": "reel",
+   "slot": "unaware / structured",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-01_v032_bottom_button.mp4",
+   "carousel_urls": [],
+   "caption": "Why the bottom button stays open. The usual story is a king who got too big for his jacket; others were doing it years before him. The real reason today: modern jackets are cut to hang with that button open.\n\nTwo buttons: fasten the top one when you stand.\nThree buttons: sometimes, always, never.\nSitting down: undo it.\n\nThe jacket at the end is Jacket 222 (hook-and-bar closures), pre-production render.\n\nHow many buttons does yours have?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #suitrules #styletips #angeldepartment",
+   "youtube_title": "Why you leave the bottom button open (and the 3-button rule)",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "suit buttons",
+    "sometimes always never",
+    "style tips"
+   ],
+   "youtube_description": "Why the bottom button stays open. The usual story is a king who got too big for his jacket; others were doing it years before him. The real reason today: modern jackets are cut to hang with that button open.\n\nTwo buttons: fasten the top one when you stand.\nThree buttons: sometimes, always, never.\nSitting down: undo it.\n\nThe jacket at the end is Jacket 222 (hook-and-bar closures), pre-production render.\n\nHow many buttons does yours have?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #suitrules #styletips #angeldepartment",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2027-01-01_v033_button_side": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2027-01-01T19:30",
+   "format": "reel",
+   "slot": "unaware / exploratory",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-01_v033_button_side.mp4",
+   "carousel_urls": [],
+   "caption": "Men's shirts button on the right, women's on the left. Why?\n\n1. Swords: drawn with the right hand from the left hip.\n2. Servants: most maids were right-handed.\n3. Horses: side-saddle and the wind.\n\nHonest answer: nobody knows for sure. The Smithsonian calls the theories plausible.\n\nPolo 111 at the end, pre-production render. Which one did you pick?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #fashionhistory #didyouknow #angeldepartment",
+   "youtube_title": "Why men's shirts button on the right (nobody knows for sure)",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "shirt buttons",
+    "fashion history",
+    "did you know"
+   ],
+   "youtube_description": "Men's shirts button on the right, women's on the left. Why?\n\n1. Swords: drawn with the right hand from the left hip.\n2. Servants: most maids were right-handed.\n3. Horses: side-saddle and the wind.\n\nHonest answer: nobody knows for sure. The Smithsonian calls the theories plausible.\n\nPolo 111 at the end, pre-production render. Which one did you pick?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #fashionhistory #didyouknow #angeldepartment",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  }
+ }
 }
