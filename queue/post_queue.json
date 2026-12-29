@@ -1,49 +1,25 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-28T08:35-05:00",
+ "updated": "2026-12-29T09:00-05:00",
  "items": {
-  "2027-01-02_v035_henley_name": {
+  "2027-01-02_v038_our_name": {
    "hold": false,
    "hold_reason": "",
-   "scheduled_for_et": "2027-01-02T11:30",
+   "scheduled_for_et": "2027-01-02T19:30",
    "format": "reel",
-   "slot": "unaware / structured",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-02_v035_henley_name.mp4",
+   "slot": "most / structured",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-02_v038_our_name.mp4",
    "carousel_urls": [],
-   "caption": "Why is it called a henley? It's named after Henley-on-Thames, the English river town whose rowing regatta was first held in 1839. The shirt takes its name from the rowers there.\n\nWhat makes a henley a henley:\n1. No collar\n2. A short placket\n3. Buttons, usually two to five\n\nShown: Henley 001 in oxblood, pre-production render.\n\nHow many buttons do you leave open?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #henley #stylehistory #angeldepartment",
-   "youtube_title": "Why is it called a henley? The town, the rowers, and the three things that make one",
+   "caption": "Where's it from? The best compliment a shirt can get, because nothing on it told them.\n\nPolo 111 has no logo on the chest. Our name is on the buttons: two of them, engraved AD. Trouser 001 closes on a four-point star, and the back pocket has one too. The pieces don't get names, just numbers: Polo 111, Trouser 001, Jacket 222.\n\nPre-production renders and illustrations.\n\nRecognised, or asked?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #nologo #quietstyle #angeldepartment",
+   "youtube_title": "No logo on the shirt. So where's the name? (Polo 111)",
    "youtube_tags": [
     "menswear",
     "men's style",
-    "henley shirt",
-    "style history",
-    "henley-on-thames"
+    "no logo",
+    "knit polo",
+    "quiet style"
    ],
-   "youtube_description": "Why is it called a henley? It's named after Henley-on-Thames, the English river town whose rowing regatta was first held in 1839. The shirt takes its name from the rowers there.\n\nWhat makes a henley a henley:\n1. No collar\n2. A short placket\n3. Buttons, usually two to five\n\nShown: Henley 001 in oxblood, pre-production render.\n\nHow many buttons do you leave open?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #henley #stylehistory #angeldepartment",
-   "posted_to": {
-    "tiktok": null,
-    "instagram": null,
-    "youtube": null
-   }
-  },
-  "2027-01-02_v036_coat_off": {
-   "hold": false,
-   "hold_reason": "",
-   "scheduled_for_et": "2027-01-02T17:30",
-   "format": "reel",
-   "slot": "problem / exploratory",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-02_v036_coat_off.mp4",
-   "carousel_urls": [],
-   "caption": "Your coat gets seen first. Then it comes off at dinner, and what's underneath has the rest of the night.\n\nThe coat-off test: before you leave, take the coat off in the mirror. Did you choose what's left, or just cover it? Build the outfit first. Add the coat last.\n\nFriend three: Polo 111 with Trouser 001, pre-production render.\n\nWhich friend are you?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #winteroutfits #styletips #angeldepartment",
-   "youtube_title": "The coat-off test: does your outfit still work when the coat comes off?",
-   "youtube_tags": [
-    "menswear",
-    "men's style",
-    "winter outfits",
-    "what to wear under a coat",
-    "style tips"
-   ],
-   "youtube_description": "Your coat gets seen first. Then it comes off at dinner, and what's underneath has the rest of the night.\n\nThe coat-off test: before you leave, take the coat off in the mirror. Did you choose what's left, or just cover it? Build the outfit first. Add the coat last.\n\nFriend three: Polo 111 with Trouser 001, pre-production render.\n\nWhich friend are you?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #winteroutfits #styletips #angeldepartment",
+   "youtube_description": "Where's it from? The best compliment a shirt can get, because nothing on it told them.\n\nPolo 111 has no logo on the chest. Our name is on the buttons: two of them, engraved AD. Trouser 001 closes on a four-point star, and the back pocket has one too. The pieces don't get names, just numbers: Polo 111, Trouser 001, Jacket 222.\n\nPre-production renders and illustrations.\n\nRecognised, or asked?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #nologo #quietstyle #angeldepartment",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
