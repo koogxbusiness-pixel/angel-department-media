@@ -1,25 +1,49 @@
 {
  "_about": "Hand-off between the cloud MAKER (writes items) and the laptop POSTER (schedules them in TikTok Studio, Meta Business Suite, YouTube Studio and fills posted_to: scheduled | failed | skipped, plus posted_note). Times are ET. The maker copies posted_to back into AI-Video-Editing autopilot/post_queue.json and the ledger. Remove nothing; the maker archives done items. Items with hold: true must NOT be scheduled. Dec 9 (owner, 3:58 PM): no Instagram Trial reels; post every item as a normal reel on all three apps. Items with hold: true are banked, not scheduled.",
- "updated": "2026-12-29T09:00-05:00",
+ "updated": "2026-12-30T08:35-05:00",
  "items": {
-  "2027-01-02_v038_our_name": {
+  "2027-01-03_v041_tee_tuck": {
    "hold": false,
    "hold_reason": "",
-   "scheduled_for_et": "2027-01-02T19:30",
+   "scheduled_for_et": "2027-01-03T11:30",
    "format": "reel",
-   "slot": "most / structured",
-   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-02_v038_our_name.mp4",
+   "slot": "unaware / structured",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-03_v041_tee_tuck.mp4",
    "carousel_urls": [],
-   "caption": "Where's it from? The best compliment a shirt can get, because nothing on it told them.\n\nPolo 111 has no logo on the chest. Our name is on the buttons: two of them, engraved AD. Trouser 001 closes on a four-point star, and the back pocket has one too. The pieces don't get names, just numbers: Polo 111, Trouser 001, Jacket 222.\n\nPre-production renders and illustrations.\n\nRecognised, or asked?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #nologo #quietstyle #angeldepartment",
-   "youtube_title": "No logo on the shirt. So where's the name? (Polo 111)",
+   "caption": "In or out? Tucking a T-shirt can feel like trying too hard.\n\nThe tee started as underwear: the US Navy added it to the uniform in 1913, to wear underneath, and it only really came outside after the Second World War.\n\nSo let your trousers decide. Relaxed trousers on the hips: leaving it out is easy, with the hem around the middle of the fly. A higher waist with pleats: some style writers would tuck it, because a loose tee hides the waist.\n\nShown: Trouser 001 (pre-production render) and illustrations.\n\nTuck trousers, or leave-it-out trousers?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #tshirt #tuckedin #angeldepartment",
+   "youtube_title": "Tucked or untucked T-shirt? Let your trousers decide",
    "youtube_tags": [
     "menswear",
     "men's style",
-    "no logo",
-    "knit polo",
-    "quiet style"
+    "t-shirt",
+    "tucked in",
+    "t-shirt history"
    ],
-   "youtube_description": "Where's it from? The best compliment a shirt can get, because nothing on it told them.\n\nPolo 111 has no logo on the chest. Our name is on the buttons: two of them, engraved AD. Trouser 001 closes on a four-point star, and the back pocket has one too. The pieces don't get names, just numbers: Polo 111, Trouser 001, Jacket 222.\n\nPre-production renders and illustrations.\n\nRecognised, or asked?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #nologo #quietstyle #angeldepartment",
+   "youtube_description": "In or out? Tucking a T-shirt can feel like trying too hard.\n\nThe tee started as underwear: the US Navy added it to the uniform in 1913, to wear underneath, and it only really came outside after the Second World War.\n\nSo let your trousers decide. Relaxed trousers on the hips: leaving it out is easy, with the hem around the middle of the fly. A higher waist with pleats: some style writers would tuck it, because a loose tee hides the waist.\n\nShown: Trouser 001 (pre-production render) and illustrations.\n\nTuck trousers, or leave-it-out trousers?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #tshirt #tuckedin #angeldepartment",
+   "posted_to": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   }
+  },
+  "2027-01-03_v042_sleeve_gap": {
+   "hold": false,
+   "hold_reason": "",
+   "scheduled_for_et": "2027-01-03T17:30",
+   "format": "reel",
+   "slot": "problem / exploratory",
+   "media_url": "https://raw.githubusercontent.com/koogxbusiness-pixel/angel-department-media/main/videos/2027-01-03_v042_sleeve_gap.mp4",
+   "carousel_urls": [],
+   "caption": "Arms look small in a good polo? Check the sleeves.\n\nStyle guides warn that roomy sleeves can make your arms look smaller. The test: face the mirror, arms down. Do the sleeves lie on your arm, or stick out? Then slide your fingers under the sleeve. Two fit? Fine. Room for more? Too wide.\n\nShown: Polo 111 (pre-production render, designed with an elastic rib cuff) and illustrations.\n\nBe honest: how many fingers?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #polo #fittips #angeldepartment",
+   "youtube_title": "Why your arms look small in a polo: the two-finger sleeve test",
+   "youtube_tags": [
+    "menswear",
+    "men's style",
+    "polo shirt",
+    "fit tips",
+    "sleeve fit"
+   ],
+   "youtube_description": "Arms look small in a good polo? Check the sleeves.\n\nStyle guides warn that roomy sleeves can make your arms look smaller. The test: face the mirror, arms down. Do the sleeves lie on your arm, or stick out? Then slide your fingers under the sleeve. Two fit? Fine. Room for more? Too wide.\n\nShown: Polo 111 (pre-production render, designed with an elastic rib cuff) and illustrations.\n\nBe honest: how many fingers?\n\nWaitlist is open. Link in bio: https://angeldepartment.com/pages/early-access\n#menswear #mensstyle #polo #fittips #angeldepartment",
    "posted_to": {
     "tiktok": null,
     "instagram": null,
