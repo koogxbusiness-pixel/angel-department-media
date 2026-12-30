@@ -3,8 +3,8 @@
  "updated": "2026-12-30T08:35-05:00",
  "items": {
   "2027-01-03_v041_tee_tuck": {
-   "hold": false,
-   "hold_reason": "",
+   "hold": true,
+   "hold_reason": "Dec 30: made the old way, not from the reference PDFs, and Jan 3 is already full. Held until the owner says to post.",
    "scheduled_for_et": "2027-01-03T11:30",
    "format": "reel",
    "slot": "unaware / structured",
@@ -27,8 +27,8 @@
    }
   },
   "2027-01-03_v042_sleeve_gap": {
-   "hold": false,
-   "hold_reason": "",
+   "hold": true,
+   "hold_reason": "Dec 30: made the old way, not from the reference PDFs, and Jan 3 is already full. Held until the owner says to post.",
    "scheduled_for_et": "2027-01-03T17:30",
    "format": "reel",
    "slot": "problem / exploratory",
